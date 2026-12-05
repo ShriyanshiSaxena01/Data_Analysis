@@ -1,4 +1,4 @@
-Sure! Below is your complete document with **all 11 sections of Day 1 restored**, followed by a separate Day 2 section containing your new practical.
+<!-- Sure! Below is your complete document with **all 11 sections of Day 1 restored**, followed by a separate Day 2 section containing your new practical.
 
 # Python – Day 1 Notes
 
@@ -880,4 +880,686 @@ Note: Parentheses can be used to control the order of calculations. Operators at
 - Day 2 – Importing modules, JSON and working with directories.
 - Day 3 – Data types, input, type conversion and operators.
 
-Next, we can build Day 4 notes in exactly the same format as you continue learning.
+Next, we can build Day 4 notes in exactly the same format as you continue learning. -->
+
+
+
+<!-- 
+# Python – Day 5 Notes
+
+## 1. What is a List in Python?
+
+A list is a collection of items stored in a particular order.
+
+Lists are:
+- **Ordered:** Items maintain their insertion order.
+- **Mutable:** Items can be changed after creating the list.
+- **Allow duplicates:** The same item can appear multiple times.
+- **Allow different data types:** A single list can contain integers, strings, floats, and Boolean values.
+
+Lists are created using square brackets `[ ]`.
+
+**Example:**
+
+```python
+names = ["shriyanshi", "shreya", "sneha", "priya", "ananya"]
+
+print(names)
+```
+
+**Output:**
+
+```text
+['shriyanshi', 'shreya', 'sneha', 'priya', 'ananya']
+```
+
+## 2. Creating a List with Different Data Types
+
+Python lists can store different types of values in the same list.
+
+**Example:**
+
+```python
+elements = [1, 2, 3, 4, 5, False, True, "shriyanshi", 3.14]
+
+print(elements)
+```
+
+**Output:**
+
+```text
+[1, 2, 3, 4, 5, False, True, 'shriyanshi', 3.14]
+```
+
+This list contains:
+- Integers: `1, 2, 3, 4, 5`
+- Boolean values: `False, True`
+- String: `"shriyanshi"`
+- Float: `3.14`
+
+## 3. List Indexing
+
+Indexing means accessing individual elements of a list using their positions.
+
+Python indexing starts from `0`.
+
+**Example:**
+
+```python
+elements = [1, 2, 3, 4, 5, False, True, "shriyanshi", 3.14]
+
+print(elements[0])
+print(elements[1])
+print(elements[2])
+print(elements[3])
+print(elements[4])
+print(elements[5])
+print(elements[6])
+print(elements[7])
+print(elements[8])
+```
+
+**Output:**
+
+```text
+1
+2
+3
+4
+5
+False
+True
+shriyanshi
+3.14
+```
+
+### Understanding List Indexing
+
+| Element | 1 | 2 | 3 | 4 | 5 | False | True | shriyanshi | 3.14 |
+|---|---|---|---|---|---|---|---|---|---|
+| Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+
+**Important:**
+- Positive indexing starts from `0`.
+- Negative indexing starts from `-1` (right to left).
+- Accessing an invalid index produces an `IndexError`.
+
+## 4. List Slicing
+
+List slicing means extracting a particular portion of a list using index positions.
+
+**Syntax:**
+
+```python
+list[start:end:step]
+```
+
+- `start` – Starting index (included).
+- `end` – Ending index (excluded).
+- `step` – Number of positions to move at a time.
+
+**Example:**
+
+```python
+elements = [1, 2, 3, 4, 5, False, True, "shriyanshi", 3.14]
+
+print(elements[0:5])
+```
+
+**Output:**
+
+```text
+[1, 2, 3, 4, 5]
+```
+
+Explanation:
+
+- Starts from index `0`.
+- Stops before index `5`.
+- Returns elements from index `0` to `4`.
+
+## 5. List Mutability
+
+Lists in Python are mutable, meaning we can change, add, or remove elements after creating a list.
+
+**Example:**
+
+```python
+elements = [1, 2, 3, 4, 5]
+
+elements[0] = 10
+
+print(elements)
+```
+
+**Output:**
+
+```text
+[10, 2, 3, 4, 5]
+```
+
+Explanation:
+
+- Initially, the first element was `1`.
+- Using `elements[0] = 10`, we changed it to `10`.
+- The original list was modified.
+
+## 6. Finding the Length of a List – len()
+
+The `len()` function returns the total number of elements present in a list.
+
+**Example:**
+
+```python
+items = ["apples", "oranges", "bananas", "grapes"]
+
+print(len(items))
+```
+
+**Output:**
+
+```text
+4
+```
+
+There are four elements in the list.
+
+## 7. Adding Elements to a List
+
+Python provides different methods to add elements to a list.
+
+### 1. append()
+
+The `append()` method adds a single element at the end of the list.
+
+**Example:**
+
+```python
+items = ["apples", "oranges", "bananas"]
+
+items.append("mangoes")
+
+print(items)
+```
+
+**Output:**
+
+```text
+['apples', 'oranges', 'bananas', 'mangoes']
+```
+
+### 2. insert()
+
+The `insert()` method adds an element at a specific index.
+
+**Syntax:**
+
+```python
+list.insert(index, element)
+```
+
+**Example:**
+
+```python
+items = ["apples", "oranges", "bananas", "grapes"]
+
+items.insert(1, "kiwi")
+
+print(items)
+```
+
+**Output:**
+
+```text
+['apples', 'kiwi', 'oranges', 'bananas', 'grapes']
+```
+
+Explanation:
+- `1` is the index position.
+- `"kiwi"` is the element being added.
+- The existing elements shift to the right.
+
+### 3. extend()
+
+The `extend()` method adds multiple elements from another iterable to the end of a list.
+
+**Example:**
+
+```python
+items = ["apples", "oranges", "bananas", "grapes"]
+
+items.extend(["pears", "pineapples"])
+
+print(items)
+```
+
+**Output:**
+
+```text
+['apples', 'oranges', 'bananas', 'grapes', 'pears', 'pineapples']
+```
+
+### Difference Between append() and extend()
+
+| append() | extend() |
+|---|---|
+| Adds a single element to the list | Adds multiple elements from an iterable |
+| Adds the argument as one item | Adds each element separately |
+| `items.append("mangoes")` | `items.extend(["pears", "mangoes"])` |
+
+**Important:** If you use `append()` with a list, the entire list is added as one nested element.
+
+## 8. Removing Elements from a List
+
+Python provides different methods to remove elements from a list.
+
+### 1. remove()
+
+The `remove()` method removes the first occurrence of a specified value.
+
+**Example:**
+
+```python
+items = ["apples", "kiwi", "oranges", "bananas"]
+
+items.remove("kiwi")
+
+print(items)
+```
+
+**Output:**
+
+```text
+['apples', 'oranges', 'bananas']
+```
+
+Note: If the specified element does not exist, Python raises a `ValueError`.
+
+### 2. pop()
+
+The `pop()` method removes an element using its index and returns the removed element.
+
+- If an index is provided, it removes the element at that position.
+- If no index is provided, it removes the last element.
+
+**Example 1: Removing an element using an index**
+
+```python
+items = ["apples", "oranges", "bananas", "grapes"]
+
+items.pop(2)
+
+print(items)
+```
+
+**Output:**
+
+```text
+['apples', 'oranges', 'grapes']
+```
+
+**Example 2: Removing the last element**
+
+```python
+items = ["apples", "oranges", "bananas"]
+
+items.pop()
+
+print(items)
+```
+
+**Output:**
+
+```text
+['apples', 'oranges']
+```
+
+## 9. Finding the Index of an Element – index()
+
+The `index()` method returns the position of the first occurrence of a specified element.
+
+**Example:**
+
+```python
+items = ["apples", "oranges", "bananas", "grapes"]
+
+print(items.index("grapes"))
+```
+
+**Output:**
+
+```text
+3
+```
+
+Explanation:
+
+The element `"grapes"` is present at index `3`.
+
+Note: If the element is not present, Python raises a `ValueError`.
+
+## 10. Sorting a List – sort()
+
+The `sort()` method arranges list elements in a particular order.
+
+### 1. Ascending Order
+
+Arranges elements from smallest to largest.
+
+**Example:**
+
+```python
+numbers = [5, 2, 9, 1, 5, 6]
+
+numbers.sort()
+
+print(numbers)
+```
+
+**Output:**
+
+```text
+[1, 2, 5, 5, 6, 9]
+```
+
+### 2. Descending Order
+
+Arranges elements from largest to smallest.
+
+**Example:**
+
+```python
+numbers = [5, 2, 9, 1, 5, 6]
+
+numbers.sort(reverse=True)
+
+print(numbers)
+```
+
+**Output:**
+
+```text
+[9, 6, 5, 5, 2, 1]
+```
+
+**Important:**
+- `sort()` arranges the original list.
+- `reverse=True` sorts the elements in descending order.
+- `sort()` returns `None`, not a new sorted list.
+
+## 11. Membership Operator – in
+
+The `in` operator checks whether a particular element exists in a list.
+
+It returns:
+- `True` if the element exists.
+- `False` if the element does not exist.
+
+**Example:**
+
+```python
+numbers = [5, 2, 9, 1, 5, 6]
+
+print(11 in numbers)
+print(5 in numbers)
+```
+
+**Output:**
+
+```text
+False
+True
+```
+
+Explanation:
+- `11` is not present in the list, so the result is `False`.
+- `5` is present in the list, so the result is `True`.
+
+## 12. Important Python List Methods – Quick Revision
+
+| Method / Function | Purpose |
+|---|---|
+| `len()` | Returns the number of elements |
+| `append()` | Adds one element at the end |
+| `insert()` | Adds an element at a specific index |
+| `extend()` | Adds multiple elements |
+| `remove()` | Removes the first occurrence of a value |
+| `pop()` | Removes and returns an element |
+| `index()` | Returns the index of an element |
+| `sort()` | Sorts the list |
+| `in` | Checks whether an element exists |
+
+## 13. Quick Revision
+
+| Concept | Meaning |
+|---|---|
+| List | Ordered collection of items |
+| Mutable | Elements can be changed |
+| Square brackets `[ ]` | Used to create lists |
+| Indexing | Accessing elements by position |
+| Slicing | Extracting a portion of a list |
+| `len()` | Counts the elements |
+| `append()` | Adds one element |
+| `insert()` | Adds an element at a specific position |
+| `extend()` | Adds multiple elements |
+| `remove()` | Removes an element by value |
+| `pop()` | Removes an element by index |
+| `index()` | Finds the position of an element |
+| `sort()` | Arranges elements in order |
+| `in` | Checks element membership |
+
+## Day 5 – Topics Covered
+
+- Introduction to Python Lists
+- List properties: Ordered, Mutable, and Allow Duplicates
+- Creating lists with different data types
+- List indexing
+- Positive and negative indexing
+- List slicing
+- List mutability
+- Finding list length using `len()`
+- Adding elements using `append()`, `insert()`, and `extend()`
+- Removing elements using `remove()` and `pop()`
+- Finding element positions using `index()`
+- Sorting lists using `sort()`
+- Ascending and descending order
+- Membership operator `in` -->
+
+
+
+
+
+Python – Day 6 Notes
+
+Topic: Tuples in Python
+
+1. What is a Tuple?
+
+Tuple Python का एक built-in data structure है जिसका इस्तेमाल एक ही variable में multiple values store करने के लिए किया जाता है।
+
+Important Properties of Tuple:
+
+- Tuple is ordered.
+- Tuple is immutable.
+- Tuple allows duplicate values.
+- Tuple can store different data types.
+- Tuple is written using parentheses "()".
+
+Example:
+
+numbers = (1, 4, 6)
+
+print(numbers)
+
+Output:
+
+(1, 4, 6)
+
+यहाँ "numbers" एक Tuple है जिसमें तीन elements हैं: 1, 4 और 6।
+
+---
+
+2. What is Immutable?
+
+Immutable का मतलब है कि एक बार Tuple create हो जाने के बाद उसके existing elements को directly change, add या remove नहीं कर सकते।
+
+Example:
+
+numbers = (1, 4, 6)
+
+numbers[0] = 10
+
+print(numbers)
+
+Output:
+
+TypeError
+
+यहाँ Error आएगा क्योंकि Tuple immutable होता है।
+
+3. Difference Between List and Tuple
+
+List और Tuple दोनों का इस्तेमाल एक variable में multiple values store करने के लिए होता है।
+
+इन दोनों के बीच सबसे बड़ा difference है:
+
+List| Tuple
+Mutable होती है| Immutable होता है
+Square brackets "[]" use होते हैं| Parentheses "()" use होते हैं
+Elements change कर सकते हैं| Elements change नहीं कर सकते
+Elements add और remove कर सकते हैं| Elements directly add और remove नहीं कर सकते
+
+List Example:
+
+numbers = [1, 4, 6]
+
+numbers[0] = 10
+numbers.append(8)
+
+print(numbers)
+
+Output:
+
+[10, 4, 6, 8]
+
+Tuple Example:
+
+numbers = (1, 4, 6)
+
+print(numbers)
+
+Output:
+
+(1, 4, 6)
+
+When to use Tuple?
+
+जब हमें ऐसा data store करना हो जिसे हम change नहीं करना चाहते, तब Tuple का इस्तेमाल कर सकते हैं।
+
+Examples:
+
+- Days of the week
+- Months of the year
+- Fixed coordinates
+- Fixed configuration values
+
+---
+
+4. Accessing Tuple Elements (Indexing)
+
+जैसे हम List में indexing की मदद से elements access करते हैं, वैसे ही Tuple में भी indexing कर सकते हैं।
+
+Python में indexing हमेशा 0 से शुरू होती है।
+
+Example:
+
+numbers = (1, 4, 6)
+
+print(numbers[0])
+print(numbers[1])
+print(numbers[2])
+
+Output:
+
+1
+4
+6
+
+Element| Index
+1| 0
+4| 1
+6| 2
+
+5. Negative Indexing
+
+Tuple में Negative Indexing भी कर सकते हैं, बिल्कुल List और String की तरह।
+
+Negative indexing में counting last element से शुरू होती है।
+
+Example:
+
+numbers = (1, 4, 6)
+
+print(numbers[-1])
+print(numbers[-2])
+print(numbers[-3])
+
+Output:
+
+6
+4
+1
+
+Remember:
+
+- "-1" = Last element
+- "-2" = Second last element
+- "-3" = Third last element
+
+---
+
+6. Creating a Single-Element Tuple
+
+अगर हमें सिर्फ एक element का Tuple बनाना है, तो element के बाद comma लगाना जरूरी है।
+
+Correct Way:
+
+single = (1,)
+
+print(single)
+print(type(single))
+
+Output:
+
+(1,)
+<class 'tuple'>
+
+Incorrect Way:
+
+single = (1)
+
+print(type(single))
+
+Output:
+
+<class 'int'>
+
+क्यों?
+
+क्योंकि "(1)" Python में एक normal integer है, Tuple नहीं।
+
+Remember: Single-element Tuple बनाने के लिए comma लगाना compulsory है।
+
+---
+
+7. Tuple Methods and Functions
+
+अब हम Tuple के important methods और functions देखेंगे।
+
+सबसे पहले एक Tuple create करते हैं:
+
+items = ("apple", "banana", "orange")
+
+A. len()
+
+"len()" एक built-in function है जिसका �
