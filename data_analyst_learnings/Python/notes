@@ -2515,3 +2515,186 @@ print(student)
 |---|---|---|
 | Stores | Unique elements | Key-value pairs |
 | Syntax | `{1, 2, 3}` | `{"name
+
+
+
+
+
+
+# Python – Conditional Statements Notes
+
+## 1. What are Conditional Statements?
+
+**Definition:** Conditional statements are used to make decisions in Python based on certain conditions.
+
+**Hinglish Meaning:** Conditional statements ka use code mein decisions lene ke liye hota hai. Condition True ya False hone ke basis par Python decide karta hai ki kaunsa code execute karna hai.
+
+For example:
+- If marks are 90 or above → Grade A.
+- If age is 18 or above → Eligible to vote.
+- Otherwise → Not eligible.
+
+## 2. if Statement
+
+**Definition:** The `if` statement executes a block of code only when the given condition is True.
+
+**Syntax:**
+```python
+if condition:
+    # code executes if condition is True
+```
+
+**Example:**
+```python
+a = int(input("Enter a number: "))
+
+if (a > 40):
+    print("The number is greater than 40")
+    print("thank u")
+```
+
+**Explanation:**
+- `input()` takes input from the user.
+- `int()` converts the input into an integer.
+- `a > 40` checks whether the number is greater than 40.
+- If the condition is True, both print statements execute.
+
+## 3. if-else Statement
+
+**Definition:** The `if-else` statement executes one block of code if the condition is True and another block if the condition is False.
+
+**Syntax:**
+```python
+if condition:
+    # code if condition is True
+else:
+    # code if condition is False
+```
+
+**Example:**
+```python
+a = int(input("Enter a number: "))
+
+if (a > 40):
+    print("The number is greater than 40")
+    print("thank u")
+
+else:
+    print("The number is less than or equal to 40")
+```
+
+**Explanation:**
+- If `a > 40` is True, the `if` block executes.
+- Otherwise, the `else` block executes.
+- Only one of these blocks will execute.
+
+## 4. if-elif-else Statement
+
+**Definition:** The `if-elif-else` statement is used when we have multiple conditions to check.
+
+**Hinglish Meaning:** Jab humein ek se zyada conditions check karni hoti hain, tab hum `elif` use karte hain.
+
+**Syntax:**
+```python
+if condition1:
+    # code
+elif condition2:
+    # code
+elif condition3:
+    # code
+else:
+    # code if all conditions are False
+```
+
+**Example:**
+```python
+MARKS = int(input("Enter your marks: "))
+
+if (MARKS >= 90):
+    print("You got A grade")
+
+elif (MARKS >= 80):
+    print("You got B grade")
+
+elif (MARKS >= 70):
+    print("You got C grade")
+
+else:
+    print("You got D grade")
+```
+
+**Explanation:**
+- Marks 90 or above → A Grade.
+- Marks 80 or above → B Grade.
+- Marks 70 or above → C Grade.
+- Otherwise → D Grade.
+
+**Important:** Python checks conditions from top to bottom. As soon as a condition becomes True, its block executes and the remaining conditions are skipped.
+
+## 5. Ternary Operator (Conditional Expression)
+
+**Definition:** A ternary operator is a one-line way of writing an if-else statement.
+
+**Hinglish Meaning:** Jab humein simple if-else condition ko ek hi line mein likhna hota hai, tab hum ternary operator use karte hain.
+
+**Syntax:**
+```python
+value_if_true if condition else value_if_false
+```
+
+**Example:**
+```python
+AGE = int(input("Enter your age: "))
+
+result = "You are eligible to vote" if AGE >= 18 else "You are not eligible to vote"
+
+print(result)
+```
+
+**Explanation:**
+- If `AGE >= 18` is True → First message is stored in `result`.
+- If the condition is False → Second message is stored in `result`.
+- `print(result)` displays the final result.
+
+## 6. Indentation in Python
+
+**Definition:** Indentation means the spaces at the beginning of a line of code. Python uses indentation to define blocks of code.
+
+**Hinglish Meaning:** Python mein spaces bahut important hote hain. Indentation batata hai ki kaunsa code `if`, `else` ya kisi doosre block ke andar belong karta hai.
+
+Example:
+```python
+if (a > 40):
+    print("Greater than 40")
+else:
+    print("Less than or equal to 40")
+```
+
+**Important Points:**
+- Python generally uses 4 spaces for indentation.
+- Indentation is compulsory for defining code blocks.
+- Incorrect indentation can cause an `IndentationError`.
+
+---
+
+## 7. Quick Revision – Conditional Statements
+
+| Statement | Use |
+|---|---|
+| `if` | Checks a condition |
+| `if-else` | Chooses between two blocks |
+| `if-elif-else` | Checks multiple conditions |
+| Ternary Operator | Writes if-else in one line |
+| Indentation | Defines blocks of code |
+
+## 8. Important Things to Remember
+
+1. Conditions return either `True` or `False`.
+2. `if` executes only when the condition is True.
+3. `else` executes when the `if` condition is False.
+4. `elif` is used to check additional conditions.
+5. Python checks conditions from top to bottom.
+6. Ternary operator is useful for simple one-line decisions.
+7. Indentation is compulsory in Python.
+
+**Commit Point:** `Learned Python Conditional Statements (if, if-else, if-elif-else, Ternary Operator and Indentation).`
