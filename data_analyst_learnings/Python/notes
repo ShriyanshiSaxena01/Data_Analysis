@@ -2697,4 +2697,288 @@ else:
 6. Ternary operator is useful for simple one-line decisions.
 7. Indentation is compulsory in Python.
 
-**Commit Point:** `Learned Python Conditional Statements (if, if-else, if-elif-else, Ternary Operator and Indentation).`
+
+
+
+
+
+
+
+# Python – Loops and Loop Control Statements Notes
+
+## 1. What are Loops?
+
+**Definition:** Loops are a fundamental concept in programming that allow us to execute a block of code multiple times.
+
+**Hinglish Meaning:** Loops ka use tab hota hai jab humein ek hi code ko baar-baar execute karna hota hai. Isse humein same code repeatedly likhne ki zarurat nahi padti.
+
+Python has two main types of loops:
+1. For Loop
+2. While Loop
+
+Example:
+```python
+items = ["apple", "banana", "cherry"]
+```
+
+## 2. For Loop
+
+**Definition:** A `for` loop is used to iterate over a sequence (such as a list, string, tuple, or range) and execute code for each item.
+
+**Hinglish Meaning:** For loop ka use kisi sequence ke har item ko ek-ek karke access karne ke liye hota hai.
+
+**Syntax:**
+```python
+for variable in sequence:
+    # code to execute
+```
+
+### Example 1: Iterating over a List
+
+```python
+items = ["apple", "banana", "cherry"]
+
+for item in items:
+    print(item)
+```
+
+**Output:**
+```text
+apple
+banana
+cherry
+```
+
+**Explanation:**
+- `items` is a list containing three fruits.
+- `item` takes each value from the list one by one.
+- `print(item)` displays each item.
+
+### Example 2: Using range()
+
+The `range()` function generates a sequence of numbers.
+
+```python
+for i in range(5):
+    print(i)
+```
+
+**Output:**
+```text
+0
+1
+2
+3
+4
+```
+
+**Explanation:**
+- `range(5)` generates numbers from 0 to 4.
+- It does not include the ending number (5).
+- The loop executes 5 times.
+
+### Example 3: range() with Start, Stop and Step
+
+```python
+for i in range(1, 10, 3):
+    print(i)
+```
+
+**Output:**
+```text
+1
+4
+7
+```
+
+**Explanation:**
+
+`range(start, stop, step)`
+
+- Start = 1 (starting number)
+- Stop = 10 (ending limit, excluded)
+- Step = 3 (increment by 3 each time)
+
+**Important:** Step value decides how much the number will increase or decrease in each iteration.
+
+### Example 4: Iterating over a String
+
+```python
+for char in "Hello":
+    print(char)
+```
+
+**Output:**
+```text
+H
+e
+l
+l
+o
+```
+
+**Explanation:**
+- The loop accesses each character of the string.
+- `char` stores one character at a time.
+- `print(char)` displays each character separately.
+
+## 3. While Loop
+
+**Definition:** A `while` loop executes a block of code repeatedly as long as the given condition is True.
+
+**Hinglish Meaning:** While loop tab tak execute hota hai jab tak condition True hoti hai. Jaise hi condition False hoti hai, loop stop ho jata hai.
+
+**Syntax:**
+```python
+while condition:
+    # code to execute
+```
+
+### Example 1: Using Counter
+
+```python
+counter = 0
+
+while (counter <= 5):
+    print(counter)
+    counter += 1
+```
+
+**Output:**
+```text
+0
+1
+2
+3
+4
+5
+```
+
+**Explanation:**
+- Initially, `counter = 0`.
+- The loop checks whether `counter <= 5`.
+- If True, it prints the counter.
+- `counter += 1` increases the value by 1.
+- When the counter becomes 6, the condition becomes False and the loop stops.
+
+**Important:** Always update the variable inside a while loop when required. Otherwise, the loop may run indefinitely.
+
+### Example 2: while True
+
+`while True` creates an infinite loop because its condition is always True.
+
+```python
+while True:
+    print("This will print indefinitely until the loop is broken")
+    break
+```
+
+**Explanation:**
+- `while True` keeps the loop running.
+- `break` immediately terminates the loop.
+- In this example, the message prints only once because `break` executes immediately.
+
+## 4. Break Statement
+
+**Definition:** The `break` statement is used to terminate a loop immediately, even if the loop condition is still True.
+
+**Hinglish Meaning:** Break ka use loop ko beech mein hi stop karne ke liye hota hai.
+
+**Example:**
+```python
+for i in range(10):
+    if i == 5:
+        break
+    print(i)
+```
+
+**Output:**
+```text
+0
+1
+2
+3
+4
+```
+
+**Explanation:**
+- The loop starts from 0.
+- When `i` becomes 5, the condition `i == 5` becomes True.
+- `break` terminates the entire loop.
+- Therefore, 5 and the remaining numbers are not printed.
+
+## 5. Continue Statement
+
+**Definition:** The `continue` statement skips the remaining code in the current iteration and moves to the next iteration of the loop.
+
+**Hinglish Meaning:** Continue ka use current iteration ko skip karne ke liye hota hai. Loop completely stop nahi hota, balki next iteration par chala jata hai.
+
+**Example:**
+```python
+for i in range(10):
+    if i == 5:
+        continue
+    print(i)
+```
+
+**Output:**
+```text
+0
+1
+2
+3
+4
+6
+7
+8
+9
+```
+
+**Explanation:**
+- The loop starts from 0.
+- When `i` becomes 5, the `continue` statement executes.
+- It skips `print(i)` for that iteration.
+- The loop continues with 6 and prints the remaining numbers.
+
+## 6. Difference Between for Loop and while Loop
+
+| For Loop | While Loop |
+|---|---|
+| Used to iterate over a sequence. | Used to repeat code while a condition is True. |
+| Commonly used when iterating over known sequences. | Useful when repetitions depend on a condition. |
+| Often uses `range()`. | Often uses a counter or condition. |
+
+## 7. Difference Between break and continue
+
+| Break | Continue |
+|---|---|
+| Terminates the entire loop. | Skips only the current iteration. |
+| No further iterations execute. | Next iteration starts. |
+| Completely stops the loop. | Keeps the loop running. |
+
+## 8. Quick Revision – Loops
+
+| Concept | Use |
+|---|---|
+| `for` | Iterates over a sequence. |
+| `while` | Repeats while a condition is True. |
+| `range()` | Generates a sequence of numbers. |
+| `break` | Terminates the loop. |
+| `continue` | Skips the current iteration. |
+| `while True` | Creates an infinite loop. |
+| `counter += 1` | Increases counter by 1. |
+
+## 9. Important Things to Remember
+
+1. Loops help avoid writing repetitive code.
+2. Python has two main loops: `for` and `while`.
+3. `for` loops are commonly used with lists, strings and ranges.
+4. `range(5)` generates numbers from 0 to 4.
+5. `range(start, stop, step)` accepts three arguments.
+6. `while` loops execute as long as the condition is True.
+7. `break` stops the entire loop.
+8. `continue` skips only the current iteration.
+9. Always be careful with infinite while loops.
+
+---
+
