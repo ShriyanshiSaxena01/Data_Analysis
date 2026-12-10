@@ -2982,3 +2982,169 @@ for i in range(10):
 
 ---
 
+
+
+
+
+# ==========================================
+# PYTHON - FUNCTIONS NOTES
+# ==========================================
+
+# 1. WHAT ARE FUNCTIONS?
+# A function is a block of code designed to perform a specific task.
+# It can take inputs, process them, and return an output.
+# Functions help in organizing code, making it reusable, and improving readability.
+#
+# Simple Hindi Explanation:
+# Function code ka ek block hota hai jo kisi particular task ko perform karta hai.
+# Ek baar function bana kar usse baar-baar use kar sakte hain.
+
+
+# 2. DEFINING AND CALLING A FUNCTION
+# In Python, functions are defined using the 'def' keyword.
+#
+# Syntax:
+# def function_name():
+#     statements
+
+
+# 3. FUNCTION WITH PARAMETERS AND ARGUMENTS
+
+# Parameters are variables written inside the function definition.
+# Arguments are actual values passed when calling the function.
+
+# Example:
+
+# def greet(name, lname):
+#     print("Hello! Welcome to the world of Python functions.", name, lname)
+#     print("Functions are a great way to organize your code and make it reusable.")
+
+# greet("John", "Doe")  # Calling the function with arguments
+# greet("Alice", "Smith")
+
+# Output:
+# Hello! Welcome to the world of Python functions. John Doe
+# Functions are a great way to organize your code and make it reusable.
+
+
+# 4. RETURN STATEMENT
+# The return statement sends a result back from a function.
+# We can store the returned value in a variable and use it later.
+
+# Example:
+
+# def add_numbers(num1, num2):
+#     """This function takes two numbers as input and returns their sum."""
+#     return num1 + num2
+
+# c = add_numbers(5, 10)
+# print("The sum of the two numbers is:", c)
+
+# Output:
+# The sum of the two numbers is: 15
+
+# Difference between print() and return:
+# print() displays the output on the screen.
+# return sends the value back from the function.
+
+
+# 5. DEFAULT PARAMETERS
+# Default parameters are parameters that already have a predefined value.
+# If we do not pass an argument, the default value is automatically used.
+
+# Example:
+
+# def greet(name=""):
+#     print("Hello! Welcome to the world of Python functions.", name)
+
+# greet()         # Uses the default value of name
+# greet("John")   # Uses John instead of the default value
+
+
+# 6. MULTIPLE DEFAULT PARAMETERS
+# We can assign default values to multiple parameters in a function.
+
+# Example:
+
+# def greet(name="", city="delhi"):
+#     print("Hello! Welcome to the world of Python functions.", name, city)
+
+# greet()  # Uses both default values
+# greet("John")  # Name = John, City = Delhi
+# greet(city="New York", name="Alice")
+
+# Keyword Arguments:
+# We can pass values using parameter names.
+# This allows us to change the order of arguments while calling a function.
+
+
+# 7. LAMBDA FUNCTIONS
+# A lambda function is a small anonymous function.
+# It can take any number of arguments but contains only one expression.
+# It is defined using the 'lambda' keyword.
+# Lambda functions are useful for short and simple operations.
+
+# Syntax:
+# lambda arguments: expression
+
+# Example:
+
+add = lambda x, y: x + y
+result = add(5, 10)
+
+print(result)
+
+# Output:
+# 15
+
+# Explanation:
+# lambda = Creates a lambda function.
+# x, y = Arguments.
+# x + y = Expression.
+# add = Variable storing the lambda function.
+# add(5, 10) = Calls the function.
+# result = Stores the returned value.
+
+
+# 8. NORMAL FUNCTION VS LAMBDA FUNCTION
+#
+# Normal Function:
+# - Uses the def keyword.
+# - Can contain multiple statements.
+# - Useful for complex tasks.
+#
+# Lambda Function:
+# - Uses the lambda keyword.
+# - Contains only one expression.
+# - Useful for short operations.
+
+
+# ==========================================
+# QUICK REVISION
+# ==========================================
+
+# def       = Defines a function.
+# greet()   = Calls a function.
+# Parameters = Variables inside function definition.
+# Arguments  = Actual values passed during function call.
+# return     = Sends a value back from a function.
+# print()    = Displays output on the screen.
+# Default Parameters = Predefined parameter values.
+# Keyword Arguments  = Passes values using parameter names.
+# lambda    = Creates a small anonymous function.
+
+
+# ==========================================
+# IMPORTANT POINTS
+# ==========================================
+
+# 1. Functions are defined using the def keyword.
+# 2. A function executes when it is called.
+# 3. Parameters are written during function definition.
+# 4. Arguments are passed during function calling.
+# 5. Return sends a value back from the function.
+# 6. Default parameters have predefined values.
+# 7. Lambda functions contain only one expression.
+# 8. Functions make code reusable and organized.
+
+
