@@ -1,358 +1,308 @@
-<!-- Sure! Below is your complete document with **all 11 sections of Day 1 restored**, followed by a separate Day 2 section containing your new practical.
+PYTHON LEARNING NOTES – MASTER COPY
+Format used for every main topic
+- Topic divider and clear heading
+- Definition and simple Hinglish explanation where available
+- Syntax and code examples
+- Output and step-by-step explanation
+- Types, methods, modules and subtopics where relevant
+- Quick summary / revision
+- Extra points – useful details to know beyond the original notes
+Note: The uploaded notes do not contain a Day 4 section. The original day labels and topic content have been retained rather than inventing missing lessons.
 
-# Python – Day 1 Notes
 
-## 1. What is Python?
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ------------------------------------------------------------------------- DAY 1 – PYTHON BASICS, PIP, MODULES, OS, PANDAS & NUMPY ------------------------------------------------------------------ -->Python – Day 1 Notes
+1. What is Python?
 Python is a high-level, beginner-friendly programming language used for data analysis, automation, web development, artificial intelligence, and more.
-
-## 2. Create and Run Your First Python File
-
+2. Create and Run Your First Python File
 1. Open a code editor such as VS Code.
-2. Create a file named `main.py`.
+2. Create a file named main.py.
 3. Write:
-
-```
 print("Hello, World!")
-```
-
 4. Save the file.
-5. Open the terminal in the folder where `main.py` is saved.
+5. Open the terminal in the folder where main.py is saved.
 6. Run:
-
-```
 python main.py
-```
-
-**Output:**
-
-```
+Output:
 Hello, World!
-```
-
-**Remember:**
-
-- `main.py` is the Python file name. The name `main` is common, but not compulsory.
-- `print()` displays text or values.
-- `python main.py` runs the Python file.
-
-## 3. What is pip?
-
+Remember:
+- main.py is the Python file name. The name main is common, but not compulsory.
+- print() displays text or values.
+- python main.py runs the Python file.
+3. What is pip?
 pip is Python’s package installer. It is used to install and manage external packages.
 
-**Install Pandas:**
-
-```
+Install Pandas:
 python -m pip install pandas
-```
-
-**Install NumPy:**
-
-```
+Install NumPy:
 python -m pip install numpy
-```
-
-**Install both together:**
-
-```
+Install both together:
 python -m pip install pandas numpy
-```
-
 Note: Run installation commands in the terminal, not inside your Python file.
-
-## 4. Types of Python Modules and Packages
-
-**1. Built-in / standard-library modules**
+4. Types of Python Modules and Packages
+1. Built-in / standard-library modules
 
 These are provided with Python. You can usually import them without installing anything separately.
 
-Examples: `os`, `math`, `random`, `datetime`, `sys`, `json`, and `statistics`.
+Examples: os, math, random, datetime, sys, json, and statistics.
 
-**2. External / third-party packages**
+2. External / third-party packages
 
 These are developed separately and generally need to be installed, often using pip.
 
-Examples: `pandas`, `numpy`, `matplotlib`, and `requests`.
-
-## 5. What is OS?
-
+Examples: pandas, numpy, matplotlib, and requests.
+5. What is OS?
 OS stands for Operating System. It is the main system software that manages a computer’s hardware and software and allows programs to run.
 
 Examples of operating systems: Windows, macOS, and Linux.
+6. What is the Python os Module?
+Python’s os module is a standard-library module. It lets a Python program interact with the operating system—for example, work with folders and files, view the current working directory, and create or list directories.
 
-## 6. What is the Python os Module?
+Because os is part of Python’s standard library, you do not normally need to install it with pip.
 
-Python’s `os` module is a standard-library module. It lets a Python program interact with the operating system—for example, work with folders and files, view the current working directory, and create or list directories.
-
-Because `os` is part of Python’s standard library, you do not normally need to install it with pip.
-
-**How to import os**
+How to import os
 
 Add this line at the top of your Python file:
-
-```
 import os
-```
+Useful examples
 
-**Useful examples**
-
-**1. Check the current working directory**
-
-```
+1. Check the current working directory
 import os
 print(os.getcwd())
-```
+os.getcwd() shows the folder from which the program is currently running.
 
-`os.getcwd()` shows the folder from which the program is currently running.
-
-**2. List files and folders**
-
-```
+2. List files and folders
 import os
 print(os.listdir())
-```
+os.listdir() displays the files and folders in the current directory.
 
-`os.listdir()` displays the files and folders in the current directory.
-
-**3. Create a new folder**
-
-```
+3. Create a new folder
 import os
 os.mkdir("MyFolder")
-```
+os.mkdir() creates a folder named MyFolder in the current directory. The folder should not already exist.
 
-`os.mkdir()` creates a folder named MyFolder in the current directory. The folder should not already exist.
-
-**4. Check whether a file or folder exists**
-
-```
+4. Check whether a file or folder exists
 import os
 print(os.path.exists("main.py"))
-```
-
-`os.path.exists()` returns `True` if the given path exists; otherwise, it returns `False`.
-
-## 7. Common Built-in Python Modules
-
-| Module        | What it is used for                                         |
-| ------------- | ----------------------------------------------------------- |
-| `os`          | Interacting with the operating system, files, and folders   |
-| `math`        | Mathematical functions such as square root and power        |
-| `random`      | Generating random numbers and making random selections      |
-| `datetime`    | Working with dates and times                                |
-| `time`        | Time-related functions and delays                           |
-| `sys`         | Accessing Python interpreter and system-related information |
-| `json`        | Reading and writing JSON data                               |
-| `statistics`  | Basic statistics such as mean, median, and mode             |
-| `pathlib`     | Working with file and folder paths                          |
-| `re`          | Working with regular expressions and text patterns          |
-| `csv`         | Reading and writing CSV files                               |
-| `collections` | Specialised data containers such as Counter and deque       |
-
+os.path.exists() returns True if the given path exists; otherwise, it returns False.
+7. Common Built-in Python Modules
+Module	What it is used for
+os	Interacting with the operating system, files, and folders
+math	Mathematical functions such as square root and power
+random	Generating random numbers and making random selections
+datetime	Working with dates and times
+time	Time-related functions and delays
+sys	Accessing Python interpreter and system-related information
+json	Reading and writing JSON data
+statistics	Basic statistics such as mean, median, and mode
+pathlib	Working with file and folder paths
+re	Working with regular expressions and text patterns
+csv	Reading and writing CSV files
+collections	Specialised data containers such as Counter and deque
 Important: This is a beginner-friendly selection, not the complete list. Python includes many more standard-library modules.
-
-## 8. What is Pandas?
-
+8. What is Pandas?
 Pandas is an external Python library used to organise, clean, analyse, and work with structured data, especially data in rows and columns.
-
-## 9. What is NumPy?
-
+9. What is NumPy?
 NumPy (Numerical Python) is an external Python library used for numerical and mathematical computing. It provides efficient arrays and tools for calculations.
-
-## 10. Quick Revision
-
-| Term             | Meaning                                            |
-| ---------------- | -------------------------------------------------- |
-| Python           | A programming language                             |
-| `main.py`        | A Python source-code file                          |
-| `print()`        | Displays output                                    |
-| Terminal         | Where we run commands and Python files             |
-| pip              | Python package installer                           |
-| OS               | Operating System                                   |
-| `import os`      | Imports Python’s os module                         |
-| Built-in module  | A module provided by Python’s standard library     |
-| External package | A third-party package usually installed separately |
-| Pandas           | Library for data handling and analysis             |
-| NumPy            | Library for numerical computing                    |
-
-## 11. Useful Google Search
-
+10. Quick Revision
+Term	Meaning
+Python	A programming language
+main.py	A Python source-code file
+print()	Displays output
+Terminal	Where we run commands and Python files
+pip	Python package installer
+OS	Operating System
+import os	Imports Python’s os module
+Built-in module	A module provided by Python’s standard library
+External package	A third-party package usually installed separately
+Pandas	Library for data handling and analysis
+NumPy	Library for numerical computing
+11. Useful Google Search
 To explore the full official list, search Google for:
 
-**Python 3 Standard Library**
+Python 3 Standard Library
 
-Open the official Python documentation result titled *The Python Standard Library*. It contains the full module reference, grouped by topic.
-
-## Day 1 – Topics Covered
-
+Open the official Python documentation result titled The Python Standard Library. It contains the full module reference, grouped by topic.
+Day 1 – Topics Covered
 - Python introduction
 - First Hello World program
-- Creating and running `main.py`
+- Creating and running main.py
 - Installing packages using pip
 - Built-in and external modules/packages
 - OS and Python’s os module
 - Importing os and using common os functions
 - Introduction to Pandas and NumPy
+ -------------------------------------------------------------------------Importing Modules in Python------------------------------------------------------------------
+Extra Points – More to Know
+- print() displays output, while the terminal is where you run Python commands.
+- Use python -m pip install package_name in the terminal to install external packages.
+- A built-in module such as os or json normally does not need a separate pip installation.
+- A virtual environment helps keep project dependencies separate.
+<!-- ------------------------------------------------------------------------- END OF DAY 1 – PYTHON BASICS, PIP, MODULES, OS, PANDAS & NUMPY ------------------------------------------------------------------ -->
 
----
 
-# Python – Day 2 Notes
 
-## 1. Importing Modules in Python
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ------------------------------------------------------------------------- DAY 2 – IMPORTING MODULES, JSON & OS PRACTICAL ------------------------------------------------------------------ -->Python – Day 2 Notes
+1. Importing Modules in Python
 Python allows us to import different modules into a program to use their built-in functions and features.
 
-**Example:**
-
-```
+Example:
 import os
 import json
-```
-
-- `import os` – Imports the os module to interact with the operating system, files, and folders.
-- `import json` – Imports the json module to work with JSON data.
-
-Note: Both `os` and `json` are built-in Python standard-library modules. They do not require separate installation using pip.
-
-## 2. What is JSON?
-
-JSON stands for **JavaScript Object Notation**.
+- import os – Imports the os module to interact with the operating system, files, and folders.
+- import json – Imports the json module to work with JSON data.
+Note: Both os and json are built-in Python standard-library modules. They do not require separate installation using pip.
+2. What is JSON?
+JSON stands for JavaScript Object Notation.
 
 It is a lightweight data format used to store and exchange data between applications.
 
-Python provides a built-in `json` module to work with JSON data.
+Python provides a built-in json module to work with JSON data.
 
-**Uses of JSON:**
-
+Uses of JSON:
 - Storing data.
 - Sharing data between applications.
 - Transferring data through APIs.
 - Reading and writing structured data.
-
-**Example of JSON data:**
-
-```
+Example of JSON data:
 {
     "name": "Shriyanshi",
     "age": 23,
     "course": "Python"
 }
-```
-
-## 3. Day 2 Practical Program
-
-**Code:**
-
-```
+3. Day 2 Practical Program
+Code:
 import os
 import json
 
 print("Hello, World!")
 print(os.listdir("."))
 print(os.getcwd())
-```
-
-## 4. Explanation of the Code
-
-**1. `import os`**
+4. Explanation of the Code
+1. import os
 
 Imports the os module, which allows Python to interact with the operating system.
 
-**2. `import json`**
+2. import json
 
 Imports the json module, which allows Python to read and work with JSON data.
 
-**3. `print("Hello, World!")`**
+3. print("Hello, World!")
 
 Displays the message Hello, World! on the screen.
 
-**4. `print(os.listdir("."))`**
+4. print(os.listdir("."))
 
 Displays all files and folders present in the current working directory.
-
-- `os.listdir()` lists the contents of a directory.
-- `"."` represents the current directory.
-
-**5. `print(os.getcwd())`**
+- os.listdir() lists the contents of a directory.
+- "." represents the current directory.
+5. print(os.getcwd())
 
 Displays the complete path of the current working directory.
-
-## 5. Understanding the Output
-
-**Example output:**
-
-```
+5. Understanding the Output
+Example output:
 Hello, World!
 ['main.py', 'MyFolder', '.venv']
 C:\Users\ASUS\OneDrive\Desktop\git\DATA ANALYST
-```
-
 Note: Your output may be different depending on the files and folders present in your current working directory.
-
-## 6. Important os Functions Revision
-
-| Function                    | Purpose                                          |
-| --------------------------- | ------------------------------------------------ |
-| `os.getcwd()`               | Gets the current working directory               |
-| `os.listdir(".")`           | Lists files and folders in the current directory |
-| `os.mkdir("MyFolder")`      | Creates a new folder                             |
-| `os.path.exists("main.py")` | Checks whether a file or folder exists           |
-
-## 7. Difference Between os.listdir() and os.getcwd()
-
-| Function          | What it displays                                    |
-| ----------------- | --------------------------------------------------- |
-| `os.listdir(".")` | Names of files and folders in the current directory |
-| `os.getcwd()`     | Complete path of the current working directory      |
-
-## 8. Quick Revision – Day 2
-
-| Term / Function   | Meaning                                |
-| ----------------- | -------------------------------------- |
-| `import os`       | Imports the OS module                  |
-| `import json`     | Imports the JSON module                |
-| JSON              | JavaScript Object Notation             |
-| `print()`         | Displays output                        |
-| `os.listdir(".")` | Lists files and folders                |
-| `os.getcwd()`     | Displays the current working directory |
-| `"."`             | Represents the current directory       |
-
-## Day 2 – Topics Covered
-
+6. Important os Functions Revision
+Function	Purpose
+os.getcwd()	Gets the current working directory
+"os.listdir(""."")"	Lists files and folders in the current directory
+"os.mkdir(""MyFolder"")"	Creates a new folder
+"os.path.exists(""main.py"")"	Checks whether a file or folder exists
+7. Difference Between os.listdir() and os.getcwd()
+Function	What it displays
+"os.listdir(""."")"	Names of files and folders in the current directory
+os.getcwd()	Complete path of the current working directory
+8. Quick Revision – Day 2
+Term / Function	Meaning
+import os	Imports the OS module
+import json	Imports the JSON module
+JSON	JavaScript Object Notation
+print()	Displays output
+"os.listdir(""."")"	Lists files and folders
+os.getcwd()	Displays the current working directory
+"""."""	Represents the current directory
+Day 2 – Topics Covered
 - Importing multiple Python modules
 - Introduction to JSON
 - Understanding JSON and its uses
 - Revising the Python os module
-- Using `os.listdir(".")`
-- Using `os.getcwd()`
+- Using os.listdir(".")
+- Using os.getcwd()
 - Understanding the current working directory
 - Writing and executing a combined Python practical program
+Great! Your Day 3 covers Python Data Types, Comments, Type Conversion, User Input, and Operators. I've organised your practical code into proper explanations, examples, and revision tables, keeping it separate from Day 1 and Day 2.
+
+ -------------------------------------------------------------------------Python Data Types------------------------------------------------------------------
+Extra Points – More to Know
+- import makes a module available to your Python file; it does not install the module.
+- JSON is a text-based data format. Python's json module helps convert between JSON text and Python objects.
+- The dot . in os.listdir('.') means the current working directory.
+- Your current working directory can differ from the folder where the Python file is saved.
+<!-- ------------------------------------------------------------------------- END OF DAY 2 – IMPORTING MODULES, JSON & OS PRACTICAL ------------------------------------------------------------------ -->
 
 
 
 
-Great! Your Day 3 covers **Python Data Types, Comments, Type Conversion, User Input, and Operators**. I've organised your practical code into proper explanations, examples, and revision tables, keeping it separate from Day 1 and Day 2.
 
-# Python – Day 3 Notes
 
-## 1. Python Data Types
 
+
+
+
+
+
+
+
+
+
+
+
+<!-- ------------------------------------------------------------------------- DAY 3 – DATA TYPES, COMMENTS, TYPE CONVERSION, INPUT & OPERATORS ------------------------------------------------------------------ -->Python – Day 3 Notes
+1. Python Data Types
 Data types define the type of value stored in a variable.
 
 Python has several built-in data types. Today we learned five basic data types.
-
-### Common Data Types
-
-| Data Type        | Description                    | Example         |
-| ---------------- | ------------------------------ | --------------- |
-| Integer (`int`)  | Whole numbers without decimals | `23`            |
-| String (`str`)   | Text or characters             | `"John Doe"`    |
-| Boolean (`bool`) | Represents True or False       | `True`, `False` |
-| Float (`float`)  | Numbers with decimal points    | `23.5`          |
-
-### Example:
-
-```
+Common Data Types
+Data Type	Description	Example
+Integer (int)	Whole numbers without decimals	23
+String (str)	Text or characters	"""John Doe"""
+Boolean (bool)	Represents True or False	True, False
+Float (float)	Numbers with decimal points	23.5
+Example:
 a = 23                 # Integer
 name = "John Doe"      # String
 is_admin = True        # Boolean
@@ -364,224 +314,133 @@ print(type(name))
 print(type(is_admin))
 print(type(is_banned))
 print(type(price))
-```
-
-**Output:**
-
-```
+Output:
 <class 'int'>
 <class 'str'>
 <class 'bool'>
 <class 'bool'>
 <class 'float'>
-```
-
-### What is type()?
-
-The `type()` function is used to identify the data type of a variable or value.
+What is type()?
+The type() function is used to identify the data type of a variable or value.
 
 Example:
-
-```
 age = 23
 print(type(age))
-```
-
 Output:
-
-```
 <class 'int'>
-```
-
-## 2. Comments in Python
-
+2. Comments in Python
 Comments are notes written inside Python code to explain what the code does.
 
 Python ignores comments during program execution.
-
-### Single-Line Comments
-
-A single-line comment starts with the `#` symbol.
+Single-Line Comments
+A single-line comment starts with the # symbol.
 
 Example:
-
-```
 # This is a comment
 name = "Shriyanshi"
 print(name)
-```
-
-**Output:**
-
-```
+Output:
 Shriyanshi
-```
-
-### Uses of Comments
-
+Uses of Comments
 - Explain the purpose of code.
 - Make code easier to understand.
 - Add notes for future reference.
 - Temporarily disable code while testing.
-
-## 3. Type Conversion in Python
-
+3. Type Conversion in Python
 Type conversion means changing a value from one data type to another.
 
 For example:
-
 - String to Integer
 - Integer to Float
 - Float to Integer
 - Integer to String
-
-### Common Type Conversion Functions
-
-| Function  | Purpose                                   | Example         |
-| --------- | ----------------------------------------- | --------------- |
-| `int()`   | Converts a compatible value to an integer | `int("45")`     |
-| `float()` | Converts a compatible value to a float    | `float("23.5")` |
-| `str()`   | Converts a value to a string              | `str(100)`      |
-| `bool()`  | Converts a value to a Boolean             | `bool(1)`       |
-
-### Example: String to Integer
-
-```
+Common Type Conversion Functions
+Function	Purpose	Example
+int()	Converts a compatible value to an integer	"int(""45"")"
+float()	Converts a compatible value to a float	"float(""23.5"")"
+str()	Converts a value to a string	str(100)
+bool()	Converts a value to a Boolean	bool(1)
+Example: String to Integer
 age = "45"       # String
 print(int(age) + 5)
-```
-
-**Output:**
-
-```
+Output:
 50
-```
-
 Explanation:
-
-- `"45"` is initially a string.
-- `int(age)` converts the string into an integer.
-- `5` is added to the integer.
-- The final result is `50`.
-
-**Important:** You cannot directly perform normal mathematical calculations between a string and an integer. Convert the value to the appropriate data type first.
-
-## 4. Taking Input from the User
-
-Python provides the `input()` function to accept information directly from the user.
-
-### What is input()?
-
+- "45" is initially a string.
+- int(age) converts the string into an integer.
+- 5 is added to the integer.
+- The final result is 50.
+Important: You cannot directly perform normal mathematical calculations between a string and an integer. Convert the value to the appropriate data type first.
+4. Taking Input from the User
+Python provides the input() function to accept information directly from the user.
+What is input()?
 - It pauses program execution.
 - It waits for the user to enter information.
 - The user presses Enter to submit the input.
 - It always returns the entered value as a string.
 - It can display an optional prompt message.
-
-### Example 1: Taking Name as Input
-
-```
+Example 1: Taking Name as Input
 name = input("Enter your name: ")
 print("Hello " + name)
-```
-
-**Example Output:**
-
-```
+Example Output:
 Enter your name: Shriyanshi
 Hello Shriyanshi
-```
-
-### Example 2: Taking Multiple Inputs
-
-```
+Example 2: Taking Multiple Inputs
 print("Welcome to the program")
 
 name = input("Enter your name: ")
 age = input("Enter your age: ")
 
 print("Hello " + name + ", you are " + age + " years old.")
-```
-
-**Example Output:**
-
-```
+Example Output:
 Welcome to the program
 Enter your name: Shriyanshi
 Enter your age: 23
 Hello Shriyanshi, you are 23 years old.
-```
-
-### Example 3: Converting User Input into an Integer
-
-```
+Example 3: Converting User Input into an Integer
 age = int(input("Enter your age: "))
 print(age + 5)
-```
-
-**Example Output:**
-
-```
+Example Output:
 Enter your age: 23
 28
-```
-
 Explanation:
-
-- `input()` takes the age from the user.
-- `int()` converts the input string into an integer.
-- `5` is added to the age.
-
-### Important Points About input()
-
-1. `input()` always returns a string.
-2. Use `int()` when you need whole-number calculations.
-3. Use `float()` when you need decimal-number calculations.
-4. The prompt inside `input()` helps users understand what information to enter.
-
-## 5. What are Operators in Python?
-
+- input() takes the age from the user.
+- int() converts the input string into an integer.
+- 5 is added to the age.
+Important Points About input()
+1. input() always returns a string.
+2. Use int() when you need whole-number calculations.
+3. Use float() when you need decimal-number calculations.
+4. The prompt inside input() helps users understand what information to enter.
+5. What are Operators in Python?
 Operators are special symbols or keywords that perform specific operations on one or more operands.
 
 They are used to manipulate data and variables in programming.
 
 Example:
-
-```
 5 + 3
-```
-
-- `5` and `3` are operands.
-- `+` is the operator.
-- `5 + 3` is the operation (expression).
-- `8` is the result.
-
-### Types of Python Operators
-
+- 5 and 3 are operands.
+- + is the operator.
+- 5 + 3 is the operation (expression).
+- 8 is the result.
+Types of Python Operators
 1. Arithmetic Operators
 2. Comparison Operators
 3. Logical Operators
 4. Assignment Operators
 5. Membership Operators
 6. Identity Operators
-
-## 6. Arithmetic Operators
-
+6. Arithmetic Operators
 Arithmetic operators are used to perform mathematical calculations.
-
-| Operator | Name           | Example   | Result     |
-| -------- | -------------- | --------- | ---------- |
-| `+`      | Addition       | `10 + 3`  | `13`       |
-| `-`      | Subtraction    | `10 - 3`  | `7`        |
-| `*`      | Multiplication | `10 * 3`  | `30`       |
-| `/`      | Division       | `10 / 3`  | `3.333...` |
-| `%`      | Modulus        | `10 % 3`  | `1`        |
-| `//`     | Floor Division | `10 // 3` | `3`        |
-| `**`     | Exponentiation | `10 ** 3` | `1000`     |
-
-### Practical Example
-
-```
+Operator	Name	Example	Result
++	Addition	10 + 3	13
+-	Subtraction	10 - 3	7
+*	Multiplication	10 * 3	30
+/	Division	10 / 3	3.333...
+%	Modulus	10 % 3	1
+//	Floor Division	10 // 3	3
+**	Exponentiation	10 ** 3	1000
+Practical Example
 a = 10
 b = 3
 
@@ -592,11 +451,7 @@ print("Division:", a / b)
 print("Modulus:", a % b)
 print("Floor Division:", a // b)
 print("Exponentiation:", a ** b)
-```
-
-**Output:**
-
-```
+Output:
 Addition: 13
 Subtraction: 7
 Multiplication: 30
@@ -604,31 +459,21 @@ Division: 3.3333333333333335
 Modulus: 1
 Floor Division: 3
 Exponentiation: 1000
-```
-
-### Important Difference: /, // and %
-
-- `/` – Returns the division result, usually with a decimal.
-- `//` – Returns the floor of the division result.
-- `%` – Returns the remainder after division.
-- `**` – Raises a number to the power of another number.
-
-## 7. Comparison Operators
-
-Comparison operators compare two values and return either `True` or `False`.
-
-| Operator | Meaning                  | Example           |
-| -------- | ------------------------ | ----------------- |
-| `==`     | Equal to                 | `5 == 5` → True   |
-| `!=`     | Not equal to             | `5 != 10` → True  |
-| `>`      | Greater than             | `10 > 5` → True   |
-| `<`      | Less than                | `5 < 10` → True   |
-| `>=`     | Greater than or equal to | `10 >= 10` → True |
-| `<=`     | Less than or equal to    | `5 <= 10` → True  |
-
-### Practical Example
-
-```
+Important Difference: /, // and %
+- / – Returns the division result, usually with a decimal.
+- // – Returns the floor of the division result.
+- % – Returns the remainder after division.
+- ** – Raises a number to the power of another number.
+7. Comparison Operators
+Comparison operators compare two values and return either True or False.
+Operator	Meaning	Example
+==	Equal to	5 == 5 → True
+!=	Not equal to	5 != 10 → True
+>	Greater than	10 > 5 → True
+<	Less than	5 < 10 → True
+>=	Greater than or equal to	10 >= 10 → True
+<=	Less than or equal to	5 <= 10 → True
+Practical Example
 x = 5
 y = 10
 
@@ -638,66 +483,42 @@ print("Greater Than:", x > y)
 print("Less Than:", x < y)
 print("Greater Than or Equal:", x >= y)
 print("Less Than or Equal:", x <= y)
-```
-
-**Output:**
-
-```
+Output:
 Equal: False
 Not Equal: True
 Greater Than: False
 Less Than: True
 Greater Than or Equal: False
 Less Than or Equal: True
-```
-
-## 8. Logical Operators
-
+8. Logical Operators
 Logical operators are used to combine or reverse conditions.
 
 There are three main logical operators:
-
-| Operator | Meaning | Description                              |
-| -------- | ------- | ---------------------------------------- |
-| `and`    | AND     | True only when both conditions are True  |
-| `or`     | OR      | True when at least one condition is True |
-| `not`    | NOT     | Reverses the Boolean result              |
-
-### Practical Example
-
-```
+Operator	Meaning	Description
+and	AND	True only when both conditions are True
+or	OR	True when at least one condition is True
+not	NOT	Reverses the Boolean result
+Practical Example
 p = True
 q = False
 
 print("and:", p and q)
 print("or:", p or q)
 print("not:", not p)
-```
-
-**Output:**
-
-```
+Output:
 and: False
 or: True
 not: False
-```
-
-## 9. Assignment Operators
-
+9. Assignment Operators
 Assignment operators are used to assign values to variables and update their values.
-
-| Operator | Meaning             | Example    |
-| -------- | ------------------- | ---------- |
-| `=`      | Assign value        | `num = 10` |
-| `+=`     | Add and assign      | `num += 5` |
-| `-=`     | Subtract and assign | `num -= 3` |
-| `*=`     | Multiply and assign | `num *= 2` |
-| `/=`     | Divide and assign   | `num /= 4` |
-| `%=`     | Modulus and assign  | `num %= 3` |
-
-### Practical Example
-
-```
+Operator	Meaning	Example
+=	Assign value	num = 10
++=	Add and assign	num += 5
+-=	Subtract and assign	num -= 3
+*=	Multiply and assign	num *= 2
+/=	Divide and assign	num /= 4
+%=	Modulus and assign	num %= 3
+Practical Example
 num = 10
 
 print("Initial value:", num)
@@ -713,64 +534,37 @@ print("After *= 2:", num)
 
 num /= 4
 print("After /= 4:", num)
-```
-
-**Output:**
-
-```
+Output:
 Initial value: 10
 After += 5: 15
 After -= 3: 12
 After *= 2: 24
 After /= 4: 6.0
-```
-
-**Remember:**
-
-- `num += 5` means `num = num + 5`.
-- `num -= 3` means `num = num - 3`.
-- `num *= 2` means `num = num * 2`.
-- `num /= 4` means `num = num / 4`.
-
-## 10. Other Python Operators
-
-### 1. Membership Operators
-
+Remember:
+- num += 5 means num = num + 5.
+- num -= 3 means num = num - 3.
+- num *= 2 means num = num * 2.
+- num /= 4 means num = num / 4.
+10. Other Python Operators
+1. Membership Operators
 Membership operators check whether a value exists inside a sequence, such as a string, list, or tuple.
-
-| Operator | Meaning                               |
-| -------- | ------------------------------------- |
-| `in`     | Checks whether a value exists         |
-| `not in` | Checks whether a value does not exist |
-
+Operator	Meaning
+in	Checks whether a value exists
+not in	Checks whether a value does not exist
 Example:
-
-```
 name = "Python"
 
 print("P" in name)
 print("z" not in name)
-```
-
-**Output:**
-
-```
+Output:
 True
 True
-```
-
-### 2. Identity Operators
-
+2. Identity Operators
 Identity operators check whether two variables refer to the same object in memory.
-
-| Operator | Meaning                                                 |
-| -------- | ------------------------------------------------------- |
-| `is`     | Checks whether two variables refer to the same object   |
-| `is not` | Checks whether two variables refer to different objects |
-
+Operator	Meaning
+is	Checks whether two variables refer to the same object
+is not	Checks whether two variables refer to different objects
 Example:
-
-```
 a = [1, 2, 3]
 b = a
 c = [1, 2, 3]
@@ -778,92 +572,63 @@ c = [1, 2, 3]
 print(a is b)
 print(a is c)
 print(a == c)
-```
-
-**Output:**
-
-```
+Output:
 True
 False
 True
-```
-
 Remember:
-
-- `is` checks object identity.
-- `==` checks whether values are equal.
-
-## 11. Operator Precedence in Python
-
+- is checks object identity.
+- == checks whether values are equal.
+11. Operator Precedence in Python
 Operator precedence determines the order in which operations are performed in an expression.
 
 Python follows a specific order of precedence.
-
-| Priority | Operators                        | Description                                       |
-| -------- | -------------------------------- | ------------------------------------------------- |
-| 1        | `()`                             | Parentheses                                       |
-| 2        | `**`                             | Exponentiation                                    |
-| 3        | `*`, `/`, `//`, `%`              | Multiplication, division, floor division, modulus |
-| 4        | `+`, `-`                         | Addition and subtraction                          |
-| 5        | `==`, `!=`, `<`, `>`, `<=`, `>=` | Comparison                                        |
-| 6        | `not`                            | Logical NOT                                       |
-| 7        | `and`                            | Logical AND                                       |
-| 8        | `or`                             | Logical OR                                        |
-
-### Example:
-
-```
+Priority	Operators	Description
+1	()	Parentheses
+2	**	Exponentiation
+3	*, /, //, %	Multiplication, division, floor division, modulus
+4	+, -	Addition and subtraction
+5	==, !=, <, >, <=, >=	Comparison
+6	not	Logical NOT
+7	and	Logical AND
+8	or	Logical OR
+Example:
 result = 5 + 3 * 2
 print(result)
-```
-
-**Output:**
-
-```
+Output:
 11
-```
-
 Explanation:
 
 Multiplication is performed before addition.
-
-```
 5 + (3 * 2)
 5 + 6
 11
-```
-
 Note: Parentheses can be used to control the order of calculations. Operators at the same precedence level may have their own associativity rules.
-
-## 12. Quick Revision
-
-| Topic                | Important Concept            |
-| -------------------- | ---------------------------- |
-| Integer              | Whole numbers                |
-| String               | Text values                  |
-| Boolean              | True or False                |
-| Float                | Decimal numbers              |
-| `type()`             | Identifies the data type     |
-| Comments             | Use `#`                      |
-| `int()`              | Converts to integer          |
-| `float()`            | Converts to float            |
-| `str()`              | Converts to string           |
-| `input()`            | Takes user input             |
-| Arithmetic operators | Mathematical calculations    |
-| Comparison operators | Compare values               |
-| Logical operators    | Combine conditions           |
-| Assignment operators | Assign and update values     |
-| Membership operators | Check whether a value exists |
-| Identity operators   | Compare object identity      |
-| Operator precedence  | Determines calculation order |
-
-## Day 3 – Topics Covered
-
+12. Quick Revision
+Topic	Important Concept
+Integer	Whole numbers
+String	Text values
+Boolean	True or False
+Float	Decimal numbers
+type()	Identifies the data type
+Comments	Use #
+int()	Converts to integer
+float()	Converts to float
+str()	Converts to string
+input()	Takes user input
+Arithmetic operators	Mathematical calculations
+Comparison operators	Compare values
+Logical operators	Combine conditions
+Assignment operators	Assign and update values
+Membership operators	Check whether a value exists
+Identity operators	Compare object identity
+Operator precedence	Determines calculation order
+Day 3 – Topics Covered
 - Python data types: Integer, String, Boolean, Float
-- Checking data types using `type()`
+- Checking data types using type()
 - Comments in Python
 - Type conversion
-- Taking user input using `input()`
+- Taking user input using input()
 - Converting user input into integers
 - Introduction to Python operators
 - Arithmetic operators
@@ -873,79 +638,72 @@ Note: Parentheses can be used to control the order of calculations. Operators at
 - Membership operators
 - Identity operators
 - Operator precedence
-
-**Your learning progress so far:**
-
+Your learning progress so far:
 - Day 1 – Python basics, pip, modules, OS, Pandas and NumPy.
 - Day 2 – Importing modules, JSON and working with directories.
 - Day 3 – Data types, input, type conversion and operators.
+Next, we can build Day 4 notes in exactly the same format as you continue learning.
+Extra Points – More to Know
+- input() returns a string, even when the user types digits. Convert it before numeric calculations.
+- = assigns a value; == compares two values.
+- / performs true division, // performs floor division, and % gives the remainder.
+- is checks object identity; use == when you want to compare values.
+<!-- ------------------------------------------------------------------------- END OF DAY 3 – DATA TYPES, COMMENTS, TYPE CONVERSION, INPUT & OPERATORS ------------------------------------------------------------------ -->
 
-Next, we can build Day 4 notes in exactly the same format as you continue learning. -->
 
 
 
-<!-- 
-# Python – Day 5 Notes
 
-## 1. What is a List in Python?
 
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ------------------------------------------------------------------------- DAY 5 – LISTS IN PYTHON ------------------------------------------------------------------ -->Python – Day 5 Notes
+1. What is a List in Python?
 A list is a collection of items stored in a particular order.
 
 Lists are:
-- **Ordered:** Items maintain their insertion order.
-- **Mutable:** Items can be changed after creating the list.
-- **Allow duplicates:** The same item can appear multiple times.
-- **Allow different data types:** A single list can contain integers, strings, floats, and Boolean values.
+- Ordered: Items maintain their insertion order.
+- Mutable: Items can be changed after creating the list.
+- Allow duplicates: The same item can appear multiple times.
+- Allow different data types: A single list can contain integers, strings, floats, and Boolean values.
+Lists are created using square brackets [ ].
 
-Lists are created using square brackets `[ ]`.
-
-**Example:**
-
-```python
+Example:
 names = ["shriyanshi", "shreya", "sneha", "priya", "ananya"]
 
 print(names)
-```
-
-**Output:**
-
-```text
+Output:
 ['shriyanshi', 'shreya', 'sneha', 'priya', 'ananya']
-```
-
-## 2. Creating a List with Different Data Types
-
+2. Creating a List with Different Data Types
 Python lists can store different types of values in the same list.
 
-**Example:**
-
-```python
+Example:
 elements = [1, 2, 3, 4, 5, False, True, "shriyanshi", 3.14]
 
 print(elements)
-```
-
-**Output:**
-
-```text
+Output:
 [1, 2, 3, 4, 5, False, True, 'shriyanshi', 3.14]
-```
-
 This list contains:
-- Integers: `1, 2, 3, 4, 5`
-- Boolean values: `False, True`
-- String: `"shriyanshi"`
-- Float: `3.14`
-
-## 3. List Indexing
-
+- Integers: 1, 2, 3, 4, 5
+- Boolean values: False, True
+- String: "shriyanshi"
+- Float: 3.14
+3. List Indexing
 Indexing means accessing individual elements of a list using their positions.
 
-Python indexing starts from `0`.
+Python indexing starts from 0.
 
-**Example:**
-
-```python
+Example:
 elements = [1, 2, 3, 4, 5, False, True, "shriyanshi", 3.14]
 
 print(elements[0])
@@ -957,11 +715,7 @@ print(elements[5])
 print(elements[6])
 print(elements[7])
 print(elements[8])
-```
-
-**Output:**
-
-```text
+Output:
 1
 2
 3
@@ -971,385 +725,224 @@ False
 True
 shriyanshi
 3.14
-```
-
-### Understanding List Indexing
-
-| Element | 1 | 2 | 3 | 4 | 5 | False | True | shriyanshi | 3.14 |
-|---|---|---|---|---|---|---|---|---|---|
-| Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-
-**Important:**
-- Positive indexing starts from `0`.
-- Negative indexing starts from `-1` (right to left).
-- Accessing an invalid index produces an `IndexError`.
-
-## 4. List Slicing
-
+Understanding List Indexing
+Element	1	2	3	4	5	False	True	shriyanshi	3.14
+Index	0	1	2	3	4	5	6	7	8
+Important:
+- Positive indexing starts from 0.
+- Negative indexing starts from -1 (right to left).
+- Accessing an invalid index produces an IndexError.
+4. List Slicing
 List slicing means extracting a particular portion of a list using index positions.
 
-**Syntax:**
-
-```python
+Syntax:
 list[start:end:step]
-```
-
-- `start` – Starting index (included).
-- `end` – Ending index (excluded).
-- `step` – Number of positions to move at a time.
-
-**Example:**
-
-```python
+- start – Starting index (included).
+- end – Ending index (excluded).
+- step – Number of positions to move at a time.
+Example:
 elements = [1, 2, 3, 4, 5, False, True, "shriyanshi", 3.14]
 
 print(elements[0:5])
-```
-
-**Output:**
-
-```text
+Output:
 [1, 2, 3, 4, 5]
-```
-
 Explanation:
-
-- Starts from index `0`.
-- Stops before index `5`.
-- Returns elements from index `0` to `4`.
-
-## 5. List Mutability
-
+- Starts from index 0.
+- Stops before index 5.
+- Returns elements from index 0 to 4.
+5. List Mutability
 Lists in Python are mutable, meaning we can change, add, or remove elements after creating a list.
 
-**Example:**
-
-```python
+Example:
 elements = [1, 2, 3, 4, 5]
 
 elements[0] = 10
 
 print(elements)
-```
-
-**Output:**
-
-```text
+Output:
 [10, 2, 3, 4, 5]
-```
-
 Explanation:
-
-- Initially, the first element was `1`.
-- Using `elements[0] = 10`, we changed it to `10`.
+- Initially, the first element was 1.
+- Using elements[0] = 10, we changed it to 10.
 - The original list was modified.
+6. Finding the Length of a List – len()
+The len() function returns the total number of elements present in a list.
 
-## 6. Finding the Length of a List – len()
-
-The `len()` function returns the total number of elements present in a list.
-
-**Example:**
-
-```python
+Example:
 items = ["apples", "oranges", "bananas", "grapes"]
 
 print(len(items))
-```
-
-**Output:**
-
-```text
+Output:
 4
-```
-
 There are four elements in the list.
-
-## 7. Adding Elements to a List
-
+7. Adding Elements to a List
 Python provides different methods to add elements to a list.
+1. append()
+The append() method adds a single element at the end of the list.
 
-### 1. append()
-
-The `append()` method adds a single element at the end of the list.
-
-**Example:**
-
-```python
+Example:
 items = ["apples", "oranges", "bananas"]
 
 items.append("mangoes")
 
 print(items)
-```
-
-**Output:**
-
-```text
+Output:
 ['apples', 'oranges', 'bananas', 'mangoes']
-```
+2. insert()
+The insert() method adds an element at a specific index.
 
-### 2. insert()
-
-The `insert()` method adds an element at a specific index.
-
-**Syntax:**
-
-```python
+Syntax:
 list.insert(index, element)
-```
-
-**Example:**
-
-```python
+Example:
 items = ["apples", "oranges", "bananas", "grapes"]
 
 items.insert(1, "kiwi")
 
 print(items)
-```
-
-**Output:**
-
-```text
+Output:
 ['apples', 'kiwi', 'oranges', 'bananas', 'grapes']
-```
-
 Explanation:
-- `1` is the index position.
-- `"kiwi"` is the element being added.
+- 1 is the index position.
+- "kiwi" is the element being added.
 - The existing elements shift to the right.
+3. extend()
+The extend() method adds multiple elements from another iterable to the end of a list.
 
-### 3. extend()
-
-The `extend()` method adds multiple elements from another iterable to the end of a list.
-
-**Example:**
-
-```python
+Example:
 items = ["apples", "oranges", "bananas", "grapes"]
 
 items.extend(["pears", "pineapples"])
 
 print(items)
-```
-
-**Output:**
-
-```text
+Output:
 ['apples', 'oranges', 'bananas', 'grapes', 'pears', 'pineapples']
-```
-
-### Difference Between append() and extend()
-
-| append() | extend() |
-|---|---|
-| Adds a single element to the list | Adds multiple elements from an iterable |
-| Adds the argument as one item | Adds each element separately |
-| `items.append("mangoes")` | `items.extend(["pears", "mangoes"])` |
-
-**Important:** If you use `append()` with a list, the entire list is added as one nested element.
-
-## 8. Removing Elements from a List
-
+Difference Between append() and extend()
+append()	extend()
+Adds a single element to the list	Adds multiple elements from an iterable
+Adds the argument as one item	Adds each element separately
+"items.append(""mangoes"")"	"items.extend([""pears"", ""mangoes""])"
+Important: If you use append() with a list, the entire list is added as one nested element.
+8. Removing Elements from a List
 Python provides different methods to remove elements from a list.
+1. remove()
+The remove() method removes the first occurrence of a specified value.
 
-### 1. remove()
-
-The `remove()` method removes the first occurrence of a specified value.
-
-**Example:**
-
-```python
+Example:
 items = ["apples", "kiwi", "oranges", "bananas"]
 
 items.remove("kiwi")
 
 print(items)
-```
-
-**Output:**
-
-```text
+Output:
 ['apples', 'oranges', 'bananas']
-```
-
-Note: If the specified element does not exist, Python raises a `ValueError`.
-
-### 2. pop()
-
-The `pop()` method removes an element using its index and returns the removed element.
-
+Note: If the specified element does not exist, Python raises a ValueError.
+2. pop()
+The pop() method removes an element using its index and returns the removed element.
 - If an index is provided, it removes the element at that position.
 - If no index is provided, it removes the last element.
-
-**Example 1: Removing an element using an index**
-
-```python
+Example 1: Removing an element using an index
 items = ["apples", "oranges", "bananas", "grapes"]
 
 items.pop(2)
 
 print(items)
-```
-
-**Output:**
-
-```text
+Output:
 ['apples', 'oranges', 'grapes']
-```
-
-**Example 2: Removing the last element**
-
-```python
+Example 2: Removing the last element
 items = ["apples", "oranges", "bananas"]
 
 items.pop()
 
 print(items)
-```
-
-**Output:**
-
-```text
+Output:
 ['apples', 'oranges']
-```
+9. Finding the Index of an Element – index()
+The index() method returns the position of the first occurrence of a specified element.
 
-## 9. Finding the Index of an Element – index()
-
-The `index()` method returns the position of the first occurrence of a specified element.
-
-**Example:**
-
-```python
+Example:
 items = ["apples", "oranges", "bananas", "grapes"]
 
 print(items.index("grapes"))
-```
-
-**Output:**
-
-```text
+Output:
 3
-```
-
 Explanation:
 
-The element `"grapes"` is present at index `3`.
+The element "grapes" is present at index 3.
 
-Note: If the element is not present, Python raises a `ValueError`.
-
-## 10. Sorting a List – sort()
-
-The `sort()` method arranges list elements in a particular order.
-
-### 1. Ascending Order
-
+Note: If the element is not present, Python raises a ValueError.
+10. Sorting a List – sort()
+The sort() method arranges list elements in a particular order.
+1. Ascending Order
 Arranges elements from smallest to largest.
 
-**Example:**
-
-```python
+Example:
 numbers = [5, 2, 9, 1, 5, 6]
 
 numbers.sort()
 
 print(numbers)
-```
-
-**Output:**
-
-```text
+Output:
 [1, 2, 5, 5, 6, 9]
-```
-
-### 2. Descending Order
-
+2. Descending Order
 Arranges elements from largest to smallest.
 
-**Example:**
-
-```python
+Example:
 numbers = [5, 2, 9, 1, 5, 6]
 
 numbers.sort(reverse=True)
 
 print(numbers)
-```
-
-**Output:**
-
-```text
+Output:
 [9, 6, 5, 5, 2, 1]
-```
-
-**Important:**
-- `sort()` arranges the original list.
-- `reverse=True` sorts the elements in descending order.
-- `sort()` returns `None`, not a new sorted list.
-
-## 11. Membership Operator – in
-
-The `in` operator checks whether a particular element exists in a list.
+Important:
+- sort() arranges the original list.
+- reverse=True sorts the elements in descending order.
+- sort() returns None, not a new sorted list.
+11. Membership Operator – in
+The in operator checks whether a particular element exists in a list.
 
 It returns:
-- `True` if the element exists.
-- `False` if the element does not exist.
-
-**Example:**
-
-```python
+- True if the element exists.
+- False if the element does not exist.
+Example:
 numbers = [5, 2, 9, 1, 5, 6]
 
 print(11 in numbers)
 print(5 in numbers)
-```
-
-**Output:**
-
-```text
+Output:
 False
 True
-```
-
 Explanation:
-- `11` is not present in the list, so the result is `False`.
-- `5` is present in the list, so the result is `True`.
-
-## 12. Important Python List Methods – Quick Revision
-
-| Method / Function | Purpose |
-|---|---|
-| `len()` | Returns the number of elements |
-| `append()` | Adds one element at the end |
-| `insert()` | Adds an element at a specific index |
-| `extend()` | Adds multiple elements |
-| `remove()` | Removes the first occurrence of a value |
-| `pop()` | Removes and returns an element |
-| `index()` | Returns the index of an element |
-| `sort()` | Sorts the list |
-| `in` | Checks whether an element exists |
-
-## 13. Quick Revision
-
-| Concept | Meaning |
-|---|---|
-| List | Ordered collection of items |
-| Mutable | Elements can be changed |
-| Square brackets `[ ]` | Used to create lists |
-| Indexing | Accessing elements by position |
-| Slicing | Extracting a portion of a list |
-| `len()` | Counts the elements |
-| `append()` | Adds one element |
-| `insert()` | Adds an element at a specific position |
-| `extend()` | Adds multiple elements |
-| `remove()` | Removes an element by value |
-| `pop()` | Removes an element by index |
-| `index()` | Finds the position of an element |
-| `sort()` | Arranges elements in order |
-| `in` | Checks element membership |
-
-## Day 5 – Topics Covered
-
+- 11 is not present in the list, so the result is False.
+- 5 is present in the list, so the result is True.
+12. Important Python List Methods – Quick Revision
+Method / Function	Purpose
+len()	Returns the number of elements
+append()	Adds one element at the end
+insert()	Adds an element at a specific index
+extend()	Adds multiple elements
+remove()	Removes the first occurrence of a value
+pop()	Removes and returns an element
+index()	Returns the index of an element
+sort()	Sorts the list
+in	Checks whether an element exists
+13. Quick Revision
+Concept	Meaning
+List	Ordered collection of items
+Mutable	Elements can be changed
+Square brackets [ ]	Used to create lists
+Indexing	Accessing elements by position
+Slicing	Extracting a portion of a list
+len()	Counts the elements
+append()	Adds one element
+insert()	Adds an element at a specific position
+extend()	Adds multiple elements
+remove()	Removes an element by value
+pop()	Removes an element by index
+index()	Finds the position of an element
+sort()	Arranges elements in order
+in	Checks element membership
+Day 5 – Topics Covered
 - Introduction to Python Lists
 - List properties: Ordered, Mutable, and Allow Duplicates
 - Creating lists with different data types
@@ -1357,13 +950,19 @@ Explanation:
 - Positive and negative indexing
 - List slicing
 - List mutability
-- Finding list length using `len()`
-- Adding elements using `append()`, `insert()`, and `extend()`
-- Removing elements using `remove()` and `pop()`
-- Finding element positions using `index()`
-- Sorting lists using `sort()`
+- Finding list length using len()
+- Adding elements using append(), insert(), and extend()
+- Removing elements using remove() and pop()
+- Finding element positions using index()
+- Sorting lists using sort()
 - Ascending and descending order
-- Membership operator `in` -->
+- Membership operator in
+Extra Points – More to Know
+- List indexing starts at 0; negative indexing starts at -1 from the end.
+- In slicing, the start index is included and the end index is excluded.
+- append() adds its argument as one item; extend() adds items from an iterable one by one.
+- sort() changes the original list and returns None; use sorted() when you need a new sorted list.
+<!-- ------------------------------------------------------------------------- END OF DAY 5 – LISTS IN PYTHON ------------------------------------------------------------------ -->
 
 
 
@@ -1376,476 +975,295 @@ Explanation:
 
 
 
-# Python – Day 6 Notes
-## Topic: Tuples in Python
 
-### 1. What is a Tuple?
 
-A **Tuple** is a built-in data structure in Python that is used to store multiple values in a single variable.
 
-**Important Properties of Tuples:**
 
+
+
+<!-- ------------------------------------------------------------------------- DAY 6 – TUPLES IN PYTHON ------------------------------------------------------------------ -->Python – Day 6 Notes
+Topic: Tuples in Python
+1. What is a Tuple?
+A Tuple is a built-in data structure in Python that is used to store multiple values in a single variable.
+
+Important Properties of Tuples:
 - A tuple is ordered.
 - A tuple is immutable.
 - A tuple allows duplicate values.
 - A tuple can store different data types.
-- A tuple is written using parentheses `()`.
-
-**Example:**
-
-```python
+- A tuple is written using parentheses ().
+Example:
 numbers = (1, 4, 6)
 
 print(numbers)
-```
-
-**Output:**
-
-```text
+Output:
 (1, 4, 6)
-```
-
-Here, `numbers` is a tuple containing three elements: `1`, `4`, and `6`.
-
----
-
-### 2. What is Immutable?
-
+Here, numbers is a tuple containing three elements: 1, 4, and 6.
+2. What is Immutable?
 Immutable means that once a tuple is created, its existing elements cannot be directly changed, added, or removed.
 
-**Example:**
-
-```python
+Example:
 numbers = (1, 4, 6)
 
 numbers[0] = 10
 
 print(numbers)
-```
-
-**Output:**
-
-```text
+Output:
 TypeError
-```
-
 An error occurs because tuples are immutable. We cannot directly modify their elements after creation.
-
----
-
-### 3. Difference Between List and Tuple
-
+3. Difference Between List and Tuple
 Both Lists and Tuples are used to store multiple values in a single variable.
 
 The main difference between them is:
-
-| List | Tuple |
-|---|---|
-| A list is mutable. | A tuple is immutable. |
-| Uses square brackets `[]`. | Uses parentheses `()`. |
-| Elements can be changed. | Elements cannot be directly changed. |
-| Elements can be added and removed. | Elements cannot be directly added or removed. |
-
-**List Example:**
-
-```python
+List	Tuple
+A list is mutable.	A tuple is immutable.
+Uses square brackets [].	Uses parentheses ().
+Elements can be changed.	Elements cannot be directly changed.
+Elements can be added and removed.	Elements cannot be directly added or removed.
+List Example:
 numbers = [1, 4, 6]
 
 numbers[0] = 10
 numbers.append(8)
 
 print(numbers)
-```
-
-**Output:**
-
-```text
+Output:
 [10, 4, 6, 8]
-```
-
-**Tuple Example:**
-
-```python
+Tuple Example:
 numbers = (1, 4, 6)
 
 print(numbers)
-```
-
-**Output:**
-
-```text
+Output:
 (1, 4, 6)
-```
-
-**When Should We Use a Tuple?**
+When Should We Use a Tuple?
 
 We can use tuples when we want to store data that should not be changed.
 
-**Examples:**
+Examples:
 - Days of the week
 - Months of the year
 - Fixed coordinates
 - Fixed configuration values
-
----
-
-### 4. Accessing Tuple Elements (Indexing)
-
+4. Accessing Tuple Elements (Indexing)
 Just like Lists, we can access Tuple elements using indexing.
 
-In Python, indexing always starts from `0`.
+In Python, indexing always starts from 0.
 
-**Example:**
-
-```python
+Example:
 numbers = (1, 4, 6)
 
 print(numbers[0])
 print(numbers[1])
 print(numbers[2])
-```
-
-**Output:**
-
-```text
+Output:
 1
 4
 6
-```
-
-| Element | Index |
-|---|---:|
-| 1 | 0 |
-| 4 | 1 |
-| 6 | 2 |
-
----
-
-### 5. Negative Indexing
-
+Element	Index
+1	0
+4	1
+6	2
+5. Negative Indexing
 We can also use Negative Indexing in tuples, just like Lists and Strings.
 
 In negative indexing, counting starts from the last element.
 
-**Example:**
-
-```python
+Example:
 numbers = (1, 4, 6)
 
 print(numbers[-1])
 print(numbers[-2])
 print(numbers[-3])
-```
-
-**Output:**
-
-```text
+Output:
 6
 4
 1
-```
-
-**Remember:**
-
-- `-1` = Last element
-- `-2` = Second-last element
-- `-3` = Third-last element
-
----
-
-### 6. Creating a Single-Element Tuple
-
+Remember:
+- -1 = Last element
+- -2 = Second-last element
+- -3 = Third-last element
+6. Creating a Single-Element Tuple
 To create a tuple containing only one element, it is necessary to add a comma after the element.
 
-**Correct Way:**
-
-```python
+Correct Way:
 single = (1,)
 
 print(single)
 print(type(single))
-```
-
-**Output:**
-
-```text
+Output:
 (1,)
 <class 'tuple'>
-```
-
-**Incorrect Way:**
-
-```python
+Incorrect Way:
 single = (1)
 
 print(type(single))
-```
-
-**Output:**
-
-```text
+Output:
 <class 'int'>
-```
+Why?
 
-**Why?**
+Because (1) is treated as a normal integer in Python, not as a tuple.
 
-Because `(1)` is treated as a normal integer in Python, not as a tuple.
-
-**Remember:** A comma is compulsory when creating a single-element tuple.
-
----
-
-### 7. Tuple Methods and Built-in Functions
-
+Remember: A comma is compulsory when creating a single-element tuple.
+7. Tuple Methods and Built-in Functions
 Now, let's understand some important methods and functions used with tuples.
 
 First, let's create a tuple:
-
-```python
 items = ("apple", "banana", "orange")
-```
+A. len()
+len() is a built-in function used to find the total number of elements in a tuple.
 
-#### A. len()
-
-`len()` is a built-in function used to find the total number of elements in a tuple.
-
-**Example:**
-
-```python
+Example:
 items = ("apple", "banana", "orange")
 
 print(len(items))
-```
-
-**Output:**
-
-```text
+Output:
 3
-```
+There are three elements in the tuple, so the output is 3.
+B. count()
+The count() method returns the number of times a particular element appears in a tuple.
 
-There are three elements in the tuple, so the output is `3`.
-
-#### B. count()
-
-The `count()` method returns the number of times a particular element appears in a tuple.
-
-**Example:**
-
-```python
+Example:
 numbers = (1, 2, 2, 3, 2, 4)
 
 print(numbers.count(2))
-```
-
-**Output:**
-
-```text
+Output:
 3
-```
+The number 2 appears three times in the tuple.
+C. index()
+The index() method returns the index of the first occurrence of a specified element.
 
-The number `2` appears three times in the tuple.
-
-#### C. index()
-
-The `index()` method returns the index of the first occurrence of a specified element.
-
-**Example:**
-
-```python
+Example:
 items = ("apple", "banana", "orange")
 
 print(items.index("banana"))
-```
-
-**Output:**
-
-```text
+Output:
 1
-```
+The element "banana" is present at index 1.
 
-The element `"banana"` is present at index `1`.
-
-**Important:** If the specified element does not exist in the tuple, Python raises a `ValueError`.
-
----
-
-### 8. Other Useful Built-in Functions
-
+Important: If the specified element does not exist in the tuple, Python raises a ValueError.
+8. Other Useful Built-in Functions
 Python also provides some built-in functions that can be used with tuples.
 
-**A. min() –** Returns the smallest element.
-
-```python
+A. min() – Returns the smallest element.
 numbers = (10, 20, 5, 30)
 
 print(min(numbers))
-```
-
 Output:
-
-```text
 5
-```
-
-**B. max() –** Returns the largest element.
-
-```python
+B. max() – Returns the largest element.
 numbers = (10, 20, 5, 30)
 
 print(max(numbers))
-```
-
 Output:
-
-```text
 30
-```
-
-**C. sum() –** Returns the sum of all numeric elements.
-
-```python
+C. sum() – Returns the sum of all numeric elements.
 numbers = (10, 20, 5, 30)
 
 print(sum(numbers))
-```
-
 Output:
-
-```text
 65
-```
-
----
-
-### 9. Quick Revision
-
-| Concept | Description |
-|---|---|
-| Tuple | Stores multiple values in a single variable. |
-| Ordered | Maintains the order of elements. |
-| Immutable | Elements cannot be directly modified after creation. |
-| Duplicate Values | Allows repeated elements. |
-| Indexing | Starts from `0`. |
-| Negative Indexing | Starts from `-1` for the last element. |
-| Single-Element Tuple | Requires a comma after the element. |
-| `len()` | Returns the total number of elements. |
-| `count()` | Counts occurrences of an element. |
-| `index()` | Returns the index of the first occurrence. |
-| `min()` | Returns the smallest value. |
-| `max()` | Returns the largest value. |
-| `sum()` | Returns the sum of numeric values. |
-
-**Key Takeaway:** A tuple is an ordered and immutable collection in Python. It is useful when we want to store multiple values together without directly modifying the collection.
-
+9. Quick Revision
+Concept	Description
+Tuple	Stores multiple values in a single variable.
+Ordered	Maintains the order of elements.
+Immutable	Elements cannot be directly modified after creation.
+Duplicate Values	Allows repeated elements.
+Indexing	Starts from 0.
+Negative Indexing	Starts from -1 for the last element.
+Single-Element Tuple	Requires a comma after the element.
+len()	Returns the total number of elements.
+count()	Counts occurrences of an element.
+index()	Returns the index of the first occurrence.
+min()	Returns the smallest value.
+max()	Returns the largest value.
+sum()	Returns the sum of numeric values.
+Key Takeaway: A tuple is an ordered and immutable collection in Python. It is useful when we want to store multiple values together without directly modifying the collection.
+Extra Points – More to Know
+- A tuple with one element needs a trailing comma, for example (5,).
+- Tuple immutability means tuple positions cannot be reassigned. A tuple can still contain a mutable object such as a list.
+- Tuple methods include count() and index(); useful built-in functions include len(), min(), max(), and sum() for suitable values.
+- Use a tuple when the collection should remain fixed.
+<!-- ------------------------------------------------------------------------- END OF DAY 6 – TUPLES IN PYTHON ------------------------------------------------------------------ -->
 
 
 
-# Python – Day 7 Notes
-## Topic: Sets in Python
 
-### 1. What is a Set?
 
-A **Set** is a built-in data structure in Python that is used to store multiple unique elements in a single variable.
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ------------------------------------------------------------------------- DAY 7 – SETS IN PYTHON ------------------------------------------------------------------ -->Python – Day 7 Notes
+Topic: Sets in Python
+1. What is a Set?
+A Set is a built-in data structure in Python that is used to store multiple unique elements in a single variable.
 
 A set does not allow duplicate values. If we try to add a duplicate value, Python automatically ignores it.
 
-**Important Properties of Sets:**
-
+Important Properties of Sets:
 - A set stores only unique elements.
 - A set is unordered.
 - A set does not support indexing.
 - A set is mutable, meaning we can add and remove elements.
-- A set is written using curly braces `{}`.
+- A set is written using curly braces {}.
 - A set can store elements of different data types.
-
-**Example:**
-
-```python
+Example:
 # Creating a set with duplicate values
 
 set1 = {1, 2, 3, 4, 5, 5, 6, 7, 8, 9, 10}
 
 print(set1)
-```
-
-**Output (order may vary):**
-
-```text
+Output (order may vary):
 {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
-```
+Here, the duplicate value 5 is automatically removed because sets do not allow duplicate elements.
 
-Here, the duplicate value `5` is automatically removed because sets do not allow duplicate elements.
-
-**Remember:** If we try to add an existing element to a set, it will be ignored.
-
----
-
-### 2. Adding Elements to a Set
-
+Remember: If we try to add an existing element to a set, it will be ignored.
+2. Adding Elements to a Set
 Python provides different methods to add elements to a set.
+A. add()
+The add() method is used to add a single element to a set.
 
-#### A. add()
-
-The `add()` method is used to add a single element to a set.
-
-**Example:**
-
-```python
+Example:
 set1 = {1, 2, 3, 4, 5}
 
 set1.add(11)
 
 print(set1)
-```
-
-**Output (order may vary):**
-
-```text
+Output (order may vary):
 {1, 2, 3, 4, 5, 11}
-```
-
-Here, the `add()` method adds `11` to the existing set.
-
-#### B. update()
-
-The `update()` method is used to add multiple elements to a set.
+Here, the add() method adds 11 to the existing set.
+B. update()
+The update() method is used to add multiple elements to a set.
 
 It can take an iterable such as a list, tuple, or another set.
 
-**Example:**
-
-```python
+Example:
 set1 = {1, 2, 3, 4, 5}
 
 set1.update([12, 13, 14])
 
 print(set1)
-```
-
-**Output (order may vary):**
-
-```text
+Output (order may vary):
 {1, 2, 3, 4, 5, 12, 13, 14}
-```
+Here, the update() method adds multiple elements from the list into the set.
 
-Here, the `update()` method adds multiple elements from the list into the set.
-
-**Difference Between add() and update():**
-
-| add() | update() |
-|---|---|
-| Adds a single element. | Adds multiple elements. |
-| Accepts one element. | Accepts an iterable. |
-
----
-
-### 3. Adding Elements to a String Set
-
+Difference Between add() and update():
+add()	update()
+Adds a single element.	Adds multiple elements.
+Accepts one element.	Accepts an iterable.
+3. Adding Elements to a String Set
 We can also create a set containing string values.
 
-**Example:**
-
-```python
+Example:
 items = {"orange", "apple", "banana", "grapes"}
 
 print(items)
@@ -1857,329 +1275,225 @@ print(items)
 items.update(["mango", "pear"])
 
 print(items)
-```
-
-**Explanation:**
-
+Explanation:
 - First, we create a set containing four fruits.
-- The `add()` method adds `"kiwi"` to the set.
-- The `update()` method adds `"mango"` and `"pear"` to the set.
-
-**Important:** Sets do not guarantee the order of elements. Their displayed order may differ from the order in which elements were added.
-
----
-
-### 4. Removing Elements from a Set
-
+- The add() method adds "kiwi" to the set.
+- The update() method adds "mango" and "pear" to the set.
+Important: Sets do not guarantee the order of elements. Their displayed order may differ from the order in which elements were added.
+4. Removing Elements from a Set
 Python provides different methods to remove elements from a set.
+A. remove()
+The remove() method is used to remove a specific element from a set.
 
-#### A. remove()
-
-The `remove()` method is used to remove a specific element from a set.
-
-**Example:**
-
-```python
+Example:
 items = {"orange", "apple", "banana", "grapes"}
 
 items.remove("banana")
 
 print(items)
-```
-
-**Output (order may vary):**
-
-```text
+Output (order may vary):
 {"orange", "apple", "grapes"}
-```
+Here, "banana" is removed from the set.
 
-Here, `"banana"` is removed from the set.
+Important: If the specified element does not exist in the set, remove() raises a KeyError.
+B. discard()
+The discard() method is also used to remove a specific element from a set.
 
-**Important:** If the specified element does not exist in the set, `remove()` raises a `KeyError`.
+However, unlike remove(), it does not raise an error if the specified element does not exist.
 
-#### B. discard()
-
-The `discard()` method is also used to remove a specific element from a set.
-
-However, unlike `remove()`, it does not raise an error if the specified element does not exist.
-
-**Example:**
-
-```python
+Example:
 items = {"orange", "apple", "banana", "grapes"}
 
 items.discard("kiwi")
 
 print(items)
-```
-
-**Output (order may vary):**
-
-```text
+Output (order may vary):
 {"orange", "apple", "banana", "grapes"}
-```
+Here, "kiwi" is not present in the set, so nothing is removed and no error occurs.
 
-Here, `"kiwi"` is not present in the set, so nothing is removed and no error occurs.
-
-**Difference Between remove() and discard():**
-
-| remove() | discard() |
-|---|---|
-| Removes a specified element. | Removes a specified element. |
-| Raises a `KeyError` if the element does not exist. | Does not raise an error if the element does not exist. |
-
-#### C. pop()
-
-The `pop()` method removes and returns an arbitrary element from a set.
+Difference Between remove() and discard():
+remove()	discard()
+Removes a specified element.	Removes a specified element.
+Raises a KeyError if the element does not exist.	Does not raise an error if the element does not exist.
+C. pop()
+The pop() method removes and returns an arbitrary element from a set.
 
 Since sets are unordered, we cannot specify which element should be removed.
 
-**Example:**
-
-```python
+Example:
 items = {"orange", "apple", "banana", "grapes"}
 
 a = items.pop()
 
 print(items)
 print(a)
-```
-
-**Output:**
-
-```text
+Output:
 {"orange", "banana", "grapes"}
 apple
-```
-
 The output above is only an example. The removed element may be different because sets are unordered.
 
-**Important:** The `pop()` method:
+Important: The pop() method:
 - Removes an arbitrary element.
 - Returns the removed element.
-- Raises a `KeyError` if the set is empty.
+- Raises a KeyError if the set is empty.
+D. clear()
+The clear() method is used to remove all elements from a set.
 
-#### D. clear()
-
-The `clear()` method is used to remove all elements from a set.
-
-**Example:**
-
-```python
+Example:
 items = {"orange", "apple", "banana", "grapes"}
 
 items.clear()
 
 print(items)
-```
-
-**Output:**
-
-```text
+Output:
 set()
-```
-
 Here, all elements are removed, and the set becomes empty.
+5. Finding the Length of a Set
+The len() function is a built-in Python function used to find the total number of elements in a set.
 
----
-
-### 5. Finding the Length of a Set
-
-The `len()` function is a built-in Python function used to find the total number of elements in a set.
-
-**Example:**
-
-```python
+Example:
 items = {"orange", "apple", "banana", "grapes"}
 
 print(len(items))
-```
-
-**Output:**
-
-```text
+Output:
 4
-```
-
-There are four unique elements in the set, so the output is `4`.
-
----
-
-### 6. Operations on Sets
-
+There are four unique elements in the set, so the output is 4.
+6. Operations on Sets
 Python allows us to perform mathematical set operations such as Union and Intersection.
 
 Let's create two sets:
-
-```python
 a = {1, 2, 3, 4, 5}
 b = {4, 5, 6, 7, 8}
-```
-
-#### A. Union()
-
-The `union()` method combines all unique elements from two or more sets and returns a new set.
+A. Union()
+The union() method combines all unique elements from two or more sets and returns a new set.
 
 Duplicate elements are included only once.
 
-**Example:**
-
-```python
+Example:
 a = {1, 2, 3, 4, 5}
 b = {4, 5, 6, 7, 8}
 
 result = a.union(b)
 
 print(result)
-```
-
-**Output (order may vary):**
-
-```text
+Output (order may vary):
 {1, 2, 3, 4, 5, 6, 7, 8}
-```
-
 Here:
-- Set `a` contains `{1, 2, 3, 4, 5}`.
-- Set `b` contains `{4, 5, 6, 7, 8}`.
-- The `union()` method combines both sets.
-- Common elements `4` and `5` appear only once.
+- Set a contains {1, 2, 3, 4, 5}.
+- Set b contains {4, 5, 6, 7, 8}.
+- The union() method combines both sets.
+- Common elements 4 and 5 appear only once.
+B. Intersection()
+The intersection() method returns a new set containing only the common elements present in both sets.
 
-#### B. Intersection()
-
-The `intersection()` method returns a new set containing only the common elements present in both sets.
-
-**Example:**
-
-```python
+Example:
 a = {1, 2, 3, 4, 5}
 b = {4, 5, 6, 7, 8}
 
 result = a.intersection(b)
 
 print(result)
-```
-
-**Output:**
-
-```text
+Output:
 {4, 5}
-```
-
 Here:
-- Set `a` contains `{1, 2, 3, 4, 5}`.
-- Set `b` contains `{4, 5, 6, 7, 8}`.
-- The common elements are `4` and `5`.
-- The `intersection()` method returns only these common elements.
-
-**Difference Between Union and Intersection:**
-
-| Union | Intersection |
-|---|---|
-| Combines elements from both sets. | Returns only common elements. |
-| Includes all unique elements. | Includes only matching elements. |
-| Uses `union()`. | Uses `intersection()`. |
-
----
-
-### 7. Quick Revision – Set Methods and Functions
-
-| Method / Function | Description |
-|---|---|
-| `add()` | Adds a single element to a set. |
-| `update()` | Adds multiple elements to a set. |
-| `remove()` | Removes an element and raises an error if it is missing. |
-| `discard()` | Removes an element without raising an error if it is missing. |
-| `pop()` | Removes and returns an arbitrary element. |
-| `clear()` | Removes all elements from a set. |
-| `len()` | Returns the total number of elements. |
-| `union()` | Combines unique elements from multiple sets. |
-| `intersection()` | Returns common elements from multiple sets. |
-
----
-
-### 8. Important Points to Remember
-
+- Set a contains {1, 2, 3, 4, 5}.
+- Set b contains {4, 5, 6, 7, 8}.
+- The common elements are 4 and 5.
+- The intersection() method returns only these common elements.
+Difference Between Union and Intersection:
+Union	Intersection
+Combines elements from both sets.	Returns only common elements.
+Includes all unique elements.	Includes only matching elements.
+Uses union().	Uses intersection().
+7. Quick Revision – Set Methods and Functions
+Method / Function	Description
+add()	Adds a single element to a set.
+update()	Adds multiple elements to a set.
+remove()	Removes an element and raises an error if it is missing.
+discard()	Removes an element without raising an error if it is missing.
+pop()	Removes and returns an arbitrary element.
+clear()	Removes all elements from a set.
+len()	Returns the total number of elements.
+union()	Combines unique elements from multiple sets.
+intersection()	Returns common elements from multiple sets.
+8. Important Points to Remember
 1. A set stores only unique elements.
 2. Duplicate values are automatically removed.
 3. Sets are unordered and do not support indexing.
 4. Sets are mutable, so we can add and remove elements.
-5. `add()` is used to add one element.
-6. `update()` is used to add multiple elements.
-7. `remove()` raises an error if the element is missing.
-8. `discard()` does not raise an error if the element is missing.
-9. `pop()` removes an arbitrary element.
-10. `clear()` removes all elements.
-11. `union()` combines unique elements.
-12. `intersection()` returns common elements.
+5. add() is used to add one element.
+6. update() is used to add multiple elements.
+7. remove() raises an error if the element is missing.
+8. discard() does not raise an error if the element is missing.
+9. pop() removes an arbitrary element.
+10. clear() removes all elements.
+11. union() combines unique elements.
+12. intersection() returns common elements.
+Key Takeaway: A Set in Python is an unordered collection of unique elements. It is useful when we want to store values without duplicates and perform operations such as Union and Intersection.
+Extra Points – More to Know
+- An empty set is created with set(); {} creates an empty dictionary.
+- Sets do not support indexing because they are unordered.
+- Set elements must be hashable; common immutable values such as numbers and strings can be set elements, while lists cannot.
+- remove() raises KeyError for a missing value; discard() does not.
+<!-- ------------------------------------------------------------------------- END OF DAY 7 – SETS IN PYTHON ------------------------------------------------------------------ -->
 
-**Key Takeaway:** A Set in Python is an unordered collection of unique elements. It is useful when we want to store values without duplicates and perform operations such as Union and Intersection.
 
 
 
 
-# Python – Day 6 Notes
-## Sets, Set Methods, Dictionaries & Dictionary Methods
 
-### 1. Sets in Python
 
-A **Set** is a built-in data structure in Python used to store multiple elements in a single variable.
 
-**Characteristics of Sets:**
+
+
+
+
+
+
+
+
+
+
+<!-- ------------------------------------------------------------------------- SETS, DICTIONARIES & THEIR METHODS ------------------------------------------------------------------ -->Python – Day 6 Notes
+Sets, Set Methods, Dictionaries & Dictionary Methods
+1. Sets in Python
+A Set is a built-in data structure in Python used to store multiple elements in a single variable.
+
+Characteristics of Sets:
 - Sets are unordered collections.
 - Sets contain only unique elements.
 - Duplicate values are automatically removed.
 - Sets are mutable, meaning we can add or remove elements.
-- Sets are created using curly brackets `{}`.
-
-**Example:**
-
-```python
+- Sets are created using curly brackets {}.
+Example:
 set1 = {1, 2, 3, 4, 5, 5, 6, 7, 8, 9, 10}
 
 print(set1)
-```
-
-**Output:**
-```text
+Output:
 {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
-```
+Explanation: The duplicate value 5 is automatically removed because sets do not allow duplicate elements.
 
-**Explanation:** The duplicate value `5` is automatically removed because sets do not allow duplicate elements.
+Important: Sets do not guarantee the order of elements. Their printed order may vary.
+2. Set Methods
+1. add()
 
-**Important:** Sets do not guarantee the order of elements. Their printed order may vary.
-
-### 2. Set Methods
-
-**1. add()**
-
-The `add()` method is used to add a single element to a set.
-
-```python
+The add() method is used to add a single element to a set.
 set1 = {1, 2, 3, 4, 5}
 
 set1.add(11)
 
 print(set1)
-```
+2. update()
 
-**2. update()**
-
-The `update()` method is used to add multiple elements to a set.
-
-```python
+The update() method is used to add multiple elements to a set.
 set1 = {1, 2, 3, 4, 5}
 
 set1.update([12, 13, 14])
 
 print(set1)
-```
+We can also use update() with lists, tuples and other iterables.
 
-We can also use `update()` with lists, tuples and other iterables.
-
-**3. Working with String Sets**
-
-```python
+3. Working with String Sets
 items = {"orange", "apple", "banana", "grapes"}
 
 print(items)
@@ -2189,46 +1503,32 @@ print(items)
 
 items.update(["mango", "pear"])
 print(items)
-```
+4. remove()
 
-**4. remove()**
-
-The `remove()` method is used to remove a specific element from a set.
-
-```python
+The remove() method is used to remove a specific element from a set.
 items = {"orange", "apple", "banana", "grapes"}
 
 items.remove("banana")
 
 print(items)
-```
+If the element does not exist, remove() raises a KeyError.
 
-If the element does not exist, `remove()` raises a KeyError.
+5. discard()
 
-**5. discard()**
-
-The `discard()` method is also used to remove a specific element from a set.
-
-```python
+The discard() method is also used to remove a specific element from a set.
 items = {"orange", "apple", "banana", "grapes"}
 
 items.discard("kiwi")
 
 print(items)
-```
+If the element does not exist, discard() does not raise an error.
 
-If the element does not exist, `discard()` does not raise an error.
+Difference between remove() and discard():
+- remove() raises an error if the element is not present.
+- discard() does not raise an error if the element is not present.
+6. pop()
 
-**Difference between remove() and discard():**
-
-- `remove()` raises an error if the element is not present.
-- `discard()` does not raise an error if the element is not present.
-
-**6. pop()**
-
-The `pop()` method removes and returns an arbitrary element from a set.
-
-```python
+The pop() method removes and returns an arbitrary element from a set.
 items = {"orange", "apple", "banana", "grapes"}
 
 items.pop()
@@ -2237,90 +1537,52 @@ a = items.pop()
 
 print(items)
 print(a)
-```
-
 Since sets are unordered, we cannot specify which element will be removed.
 
-**7. len()**
+7. len()
 
-The `len()` function returns the total number of elements in a set.
-
-```python
+The len() function returns the total number of elements in a set.
 items = {"orange", "apple", "banana", "grapes"}
 
 print(len(items))
-```
-
-**Output:**
-```text
+Output:
 4
-```
+8. clear()
 
-**8. clear()**
-
-The `clear()` method removes all elements from a set.
-
-```python
+The clear() method removes all elements from a set.
 items = {"orange", "apple", "banana", "grapes"}
 
 items.clear()
 
 print(items)
-```
-
-**Output:**
-```text
+Output:
 set()
-```
-
-### 3. Operations on Sets
-
+3. Operations on Sets
 Suppose we have two sets:
-
-```python
 a = {1, 2, 3, 4, 5}
 b = {4, 5, 6, 7, 8}
-```
+1. Union
 
-**1. Union**
-
-The `union()` method combines all unique elements from both sets and returns a new set.
-
-```python
+The union() method combines all unique elements from both sets and returns a new set.
 result = a.union(b)
 
 print(result)
-```
-
-**Output:**
-```text
+Output:
 {1, 2, 3, 4, 5, 6, 7, 8}
-```
+2. Intersection
 
-**2. Intersection**
-
-The `intersection()` method returns only the common elements present in both sets.
-
-```python
+The intersection() method returns only the common elements present in both sets.
 result = a.intersection(b)
 
 print(result)
-```
-
-**Output:**
-```text
+Output:
 {4, 5}
-```
-
-### 4. Dictionaries in Python
-
-A **Dictionary** is a built-in data structure in Python that allows us to store data in the form of key-value pairs.
+4. Dictionaries in Python
+A Dictionary is a built-in data structure in Python that allows us to store data in the form of key-value pairs.
 
 Each key is unique and is used to access its corresponding value.
 
-**Example:**
-
-```python
+Example:
 my_dict = {
     "name": "John",
     "age": 30,
@@ -2328,22 +1590,16 @@ my_dict = {
 }
 
 print(my_dict["name"])
-```
-
-**Output:**
-```text
+Output:
 John
-```
-
 Here:
-- `"name"` is the key.
-- `"John"` is the value.
-- `"age"` is the key.
-- `30` is the value.
-- `"city"` is the key.
-- `"New York"` is the value.
-
-**What is a Data Structure?**
+- "name" is the key.
+- "John" is the value.
+- "age" is the key.
+- 30 is the value.
+- "city" is the key.
+- "New York" is the value.
+What is a Data Structure?
 
 A data structure in Python is a way of organizing and storing data in a computer so that it can be accessed and modified efficiently.
 
@@ -2352,20 +1608,15 @@ Python provides several built-in data structures, such as:
 - Tuples
 - Sets
 - Dictionaries
-
-**Characteristics of Dictionaries:**
+Characteristics of Dictionaries:
 - Dictionaries store data in key-value pairs.
 - Keys must be unique.
 - Values can be duplicated.
 - Dictionaries are mutable.
 - Dictionaries preserve insertion order.
 - Values are accessed using their corresponding keys.
-
-### 5. Creating a Dictionary
-
-We can create a dictionary using curly brackets `{}`.
-
-```python
+5. Creating a Dictionary
+We can create a dictionary using curly brackets {}.
 student = {
     "name": "John",
     "city": "New York",
@@ -2375,204 +1626,142 @@ student = {
 }
 
 print(student)
-```
+Accessing Values in a Dictionary
 
-**Accessing Values in a Dictionary**
-
-We can access a value using its key inside square brackets `[]`.
-
-```python
+We can access a value using its key inside square brackets [].
 print(student["name"])
-```
-
-**Output:**
-```text
+Output:
 John
-```
-
-### 6. Updating Values in a Dictionary
-
+6. Updating Values in a Dictionary
 Dictionaries are mutable, meaning we can change their values after creation.
-
-```python
 student["age"] = 31
 
 print(student["age"])
-```
-
-**Output:**
-```text
+Output:
 31
-```
+7. Dictionary Methods
+1. get()
 
-### 7. Dictionary Methods
-
-**1. get()**
-
-The `get()` method is used to access the value of a particular key.
-
-```python
+The get() method is used to access the value of a particular key.
 print(student.get("name"))
 
 print(student.get("namee", "Key not found"))
-```
-
-**Output:**
-```text
+Output:
 John
 Key not found
-```
+If the key is not found, get() returns None by default. We can also provide a custom default value.
 
-If the key is not found, `get()` returns `None` by default. We can also provide a custom default value.
+Difference between get() and square brackets []:
+- get() returns None if a key is missing, unless a default value is provided.
+- Square brackets raise a KeyError if a key is missing.
+2. pop()
 
-**Difference between get() and square brackets []:**
-
-- `get()` returns `None` if a key is missing, unless a default value is provided.
-- Square brackets raise a `KeyError` if a key is missing.
-
-**2. pop()**
-
-The `pop()` method removes a specified key-value pair from a dictionary.
-
-```python
+The pop() method removes a specified key-value pair from a dictionary.
 student.pop("city")
 
 print(student)
-```
-
-**3. Adding a New Key-Value Pair**
+3. Adding a New Key-Value Pair
 
 We can add a new key-value pair by assigning a value to a new key.
-
-```python
 student["class"] = "Data Analyst"
 
 print(student)
-```
+4. popitem()
 
-**4. popitem()**
-
-The `popitem()` method removes and returns the last inserted key-value pair.
-
-```python
+The popitem() method removes and returns the last inserted key-value pair.
 student.popitem()
 
 print(student)
-```
+5. del
 
-**5. del**
-
-The `del` keyword is used to delete a specific key-value pair.
-
-```python
+The del keyword is used to delete a specific key-value pair.
 del student["is_student"]
 
 print(student)
-```
+6. keys()
 
-**6. keys()**
-
-The `keys()` method returns all the keys present in a dictionary.
-
-```python
+The keys() method returns all the keys present in a dictionary.
 print(student.keys())
-```
+7. values()
 
-**7. values()**
-
-The `values()` method returns all the values present in a dictionary.
-
-```python
+The values() method returns all the values present in a dictionary.
 print(student.values())
-```
+8. items()
 
-**8. items()**
-
-The `items()` method returns all key-value pairs in a dictionary as tuples.
-
-```python
+The items() method returns all key-value pairs in a dictionary as tuples.
 print(student.items())
-```
+9. clear()
 
-**9. clear()**
-
-The `clear()` method removes all key-value pairs from a dictionary.
-
-```python
+The clear() method removes all key-value pairs from a dictionary.
 student.clear()
 
 print(student)
-```
-
-**Output:**
-```text
+Output:
 {}
-```
-
-### 8. Important Differences Between Sets and Dictionaries
-
-| Feature | Set | Dictionary |
-|---|---|---|
-| Stores | Unique elements | Key-value pairs |
-| Syntax | `{1, 2, 3}` | `{"name
-
-
-
-
+8. Important Differences Between Sets and Dictionaries
+Feature	Set	Dictionary
+Stores	Unique elements	Key-value pairs
+Syntax	{1, 2, 3}	"`{""name"
+Extra Points – More to Know
+- Use set() for an empty set and {} for an empty dictionary.
+- Dictionary keys must be unique and hashable. Values can be changed and may be of different data types.
+- Use dict[key] to access a value when the key is expected to exist; use dict.get(key) when you want to avoid a KeyError for a missing key.
+- Sets are useful for unique values and set operations; dictionaries store key-value pairs.
+<!-- ------------------------------------------------------------------------- END OF SETS, DICTIONARIES & THEIR METHODS ------------------------------------------------------------------ -->
 
 
-# Python – Conditional Statements Notes
 
-## 1. What are Conditional Statements?
 
-**Definition:** Conditional statements are used to make decisions in Python based on certain conditions.
 
-**Hinglish Meaning:** Conditional statements ka use code mein decisions lene ke liye hota hai. Condition True ya False hone ke basis par Python decide karta hai ki kaunsa code execute karna hai.
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ------------------------------------------------------------------------- CONDITIONAL STATEMENTS IN PYTHON ------------------------------------------------------------------ -->Python – Conditional Statements Notes
+1. What are Conditional Statements?
+Definition: Conditional statements are used to make decisions in Python based on certain conditions.
+
+Hinglish Meaning: Conditional statements ka use code mein decisions lene ke liye hota hai. Condition True ya False hone ke basis par Python decide karta hai ki kaunsa code execute karna hai.
 
 For example:
 - If marks are 90 or above → Grade A.
 - If age is 18 or above → Eligible to vote.
 - Otherwise → Not eligible.
+2. if Statement
+Definition: The if statement executes a block of code only when the given condition is True.
 
-## 2. if Statement
-
-**Definition:** The `if` statement executes a block of code only when the given condition is True.
-
-**Syntax:**
-```python
+Syntax:
 if condition:
     # code executes if condition is True
-```
-
-**Example:**
-```python
+Example:
 a = int(input("Enter a number: "))
 
 if (a > 40):
     print("The number is greater than 40")
     print("thank u")
-```
-
-**Explanation:**
-- `input()` takes input from the user.
-- `int()` converts the input into an integer.
-- `a > 40` checks whether the number is greater than 40.
+Explanation:
+- input() takes input from the user.
+- int() converts the input into an integer.
+- a > 40 checks whether the number is greater than 40.
 - If the condition is True, both print statements execute.
+3. if-else Statement
+Definition: The if-else statement executes one block of code if the condition is True and another block if the condition is False.
 
-## 3. if-else Statement
-
-**Definition:** The `if-else` statement executes one block of code if the condition is True and another block if the condition is False.
-
-**Syntax:**
-```python
+Syntax:
 if condition:
     # code if condition is True
 else:
     # code if condition is False
-```
-
-**Example:**
-```python
+Example:
 a = int(input("Enter a number: "))
 
 if (a > 40):
@@ -2581,21 +1770,16 @@ if (a > 40):
 
 else:
     print("The number is less than or equal to 40")
-```
-
-**Explanation:**
-- If `a > 40` is True, the `if` block executes.
-- Otherwise, the `else` block executes.
+Explanation:
+- If a > 40 is True, the if block executes.
+- Otherwise, the else block executes.
 - Only one of these blocks will execute.
+4. if-elif-else Statement
+Definition: The if-elif-else statement is used when we have multiple conditions to check.
 
-## 4. if-elif-else Statement
+Hinglish Meaning: Jab humein ek se zyada conditions check karni hoti hain, tab hum elif use karte hain.
 
-**Definition:** The `if-elif-else` statement is used when we have multiple conditions to check.
-
-**Hinglish Meaning:** Jab humein ek se zyada conditions check karni hoti hain, tab hum `elif` use karte hain.
-
-**Syntax:**
-```python
+Syntax:
 if condition1:
     # code
 elif condition2:
@@ -2604,10 +1788,7 @@ elif condition3:
     # code
 else:
     # code if all conditions are False
-```
-
-**Example:**
-```python
+Example:
 MARKS = int(input("Enter your marks: "))
 
 if (MARKS >= 90):
@@ -2621,81 +1802,64 @@ elif (MARKS >= 70):
 
 else:
     print("You got D grade")
-```
-
-**Explanation:**
+Explanation:
 - Marks 90 or above → A Grade.
 - Marks 80 or above → B Grade.
 - Marks 70 or above → C Grade.
 - Otherwise → D Grade.
+Important: Python checks conditions from top to bottom. As soon as a condition becomes True, its block executes and the remaining conditions are skipped.
+5. Ternary Operator (Conditional Expression)
+Definition: A ternary operator is a one-line way of writing an if-else statement.
 
-**Important:** Python checks conditions from top to bottom. As soon as a condition becomes True, its block executes and the remaining conditions are skipped.
+Hinglish Meaning: Jab humein simple if-else condition ko ek hi line mein likhna hota hai, tab hum ternary operator use karte hain.
 
-## 5. Ternary Operator (Conditional Expression)
-
-**Definition:** A ternary operator is a one-line way of writing an if-else statement.
-
-**Hinglish Meaning:** Jab humein simple if-else condition ko ek hi line mein likhna hota hai, tab hum ternary operator use karte hain.
-
-**Syntax:**
-```python
+Syntax:
 value_if_true if condition else value_if_false
-```
-
-**Example:**
-```python
+Example:
 AGE = int(input("Enter your age: "))
 
 result = "You are eligible to vote" if AGE >= 18 else "You are not eligible to vote"
 
 print(result)
-```
+Explanation:
+- If AGE >= 18 is True → First message is stored in result.
+- If the condition is False → Second message is stored in result.
+- print(result) displays the final result.
+6. Indentation in Python
+Definition: Indentation means the spaces at the beginning of a line of code. Python uses indentation to define blocks of code.
 
-**Explanation:**
-- If `AGE >= 18` is True → First message is stored in `result`.
-- If the condition is False → Second message is stored in `result`.
-- `print(result)` displays the final result.
-
-## 6. Indentation in Python
-
-**Definition:** Indentation means the spaces at the beginning of a line of code. Python uses indentation to define blocks of code.
-
-**Hinglish Meaning:** Python mein spaces bahut important hote hain. Indentation batata hai ki kaunsa code `if`, `else` ya kisi doosre block ke andar belong karta hai.
+Hinglish Meaning: Python mein spaces bahut important hote hain. Indentation batata hai ki kaunsa code if, else ya kisi doosre block ke andar belong karta hai.
 
 Example:
-```python
 if (a > 40):
     print("Greater than 40")
 else:
     print("Less than or equal to 40")
-```
-
-**Important Points:**
+Important Points:
 - Python generally uses 4 spaces for indentation.
 - Indentation is compulsory for defining code blocks.
-- Incorrect indentation can cause an `IndentationError`.
-
----
-
-## 7. Quick Revision – Conditional Statements
-
-| Statement | Use |
-|---|---|
-| `if` | Checks a condition |
-| `if-else` | Chooses between two blocks |
-| `if-elif-else` | Checks multiple conditions |
-| Ternary Operator | Writes if-else in one line |
-| Indentation | Defines blocks of code |
-
-## 8. Important Things to Remember
-
-1. Conditions return either `True` or `False`.
-2. `if` executes only when the condition is True.
-3. `else` executes when the `if` condition is False.
-4. `elif` is used to check additional conditions.
+- Incorrect indentation can cause an IndentationError.
+7. Quick Revision – Conditional Statements
+Statement	Use
+if	Checks a condition
+if-else	Chooses between two blocks
+if-elif-else	Checks multiple conditions
+Ternary Operator	Writes if-else in one line
+Indentation	Defines blocks of code
+8. Important Things to Remember
+1. Conditions return either True or False.
+2. if executes only when the condition is True.
+3. else executes when the if condition is False.
+4. elif is used to check additional conditions.
 5. Python checks conditions from top to bottom.
 6. Ternary operator is useful for simple one-line decisions.
 7. Indentation is compulsory in Python.
+Extra Points – More to Know
+- Conditions are evaluated from top to bottom; the first true branch runs and the remaining branches are skipped.
+- Use == to compare values; a single = is assignment.
+- Indentation defines the body of each conditional block. Python commonly uses four spaces.
+- Keep conditions clear and test boundary values such as 17, 18, and 19 for age-based rules.
+<!-- ------------------------------------------------------------------------- END OF CONDITIONAL STATEMENTS IN PYTHON ------------------------------------------------------------------ -->
 
 
 
@@ -2704,225 +1868,158 @@ else:
 
 
 
-# Python – Loops and Loop Control Statements Notes
 
-## 1. What are Loops?
 
-**Definition:** Loops are a fundamental concept in programming that allow us to execute a block of code multiple times.
 
-**Hinglish Meaning:** Loops ka use tab hota hai jab humein ek hi code ko baar-baar execute karna hota hai. Isse humein same code repeatedly likhne ki zarurat nahi padti.
+
+
+
+
+
+
+
+<!-- ------------------------------------------------------------------------- LOOPS & LOOP CONTROL STATEMENTS ------------------------------------------------------------------ -->Python – Loops and Loop Control Statements Notes
+1. What are Loops?
+Definition: Loops are a fundamental concept in programming that allow us to execute a block of code multiple times.
+
+Hinglish Meaning: Loops ka use tab hota hai jab humein ek hi code ko baar-baar execute karna hota hai. Isse humein same code repeatedly likhne ki zarurat nahi padti.
 
 Python has two main types of loops:
 1. For Loop
 2. While Loop
-
 Example:
-```python
 items = ["apple", "banana", "cherry"]
-```
+2. For Loop
+Definition: A for loop is used to iterate over a sequence (such as a list, string, tuple, or range) and execute code for each item.
 
-## 2. For Loop
+Hinglish Meaning: For loop ka use kisi sequence ke har item ko ek-ek karke access karne ke liye hota hai.
 
-**Definition:** A `for` loop is used to iterate over a sequence (such as a list, string, tuple, or range) and execute code for each item.
-
-**Hinglish Meaning:** For loop ka use kisi sequence ke har item ko ek-ek karke access karne ke liye hota hai.
-
-**Syntax:**
-```python
+Syntax:
 for variable in sequence:
     # code to execute
-```
-
-### Example 1: Iterating over a List
-
-```python
+Example 1: Iterating over a List
 items = ["apple", "banana", "cherry"]
 
 for item in items:
     print(item)
-```
-
-**Output:**
-```text
+Output:
 apple
 banana
 cherry
-```
-
-**Explanation:**
-- `items` is a list containing three fruits.
-- `item` takes each value from the list one by one.
-- `print(item)` displays each item.
-
-### Example 2: Using range()
-
-The `range()` function generates a sequence of numbers.
-
-```python
+Explanation:
+- items is a list containing three fruits.
+- item takes each value from the list one by one.
+- print(item) displays each item.
+Example 2: Using range()
+The range() function generates a sequence of numbers.
 for i in range(5):
     print(i)
-```
-
-**Output:**
-```text
+Output:
 0
 1
 2
 3
 4
-```
-
-**Explanation:**
-- `range(5)` generates numbers from 0 to 4.
+Explanation:
+- range(5) generates numbers from 0 to 4.
 - It does not include the ending number (5).
 - The loop executes 5 times.
-
-### Example 3: range() with Start, Stop and Step
-
-```python
+Example 3: range() with Start, Stop and Step
 for i in range(1, 10, 3):
     print(i)
-```
-
-**Output:**
-```text
+Output:
 1
 4
 7
-```
+Explanation:
 
-**Explanation:**
-
-`range(start, stop, step)`
-
+range(start, stop, step)
 - Start = 1 (starting number)
 - Stop = 10 (ending limit, excluded)
 - Step = 3 (increment by 3 each time)
-
-**Important:** Step value decides how much the number will increase or decrease in each iteration.
-
-### Example 4: Iterating over a String
-
-```python
+Important: Step value decides how much the number will increase or decrease in each iteration.
+Example 4: Iterating over a String
 for char in "Hello":
     print(char)
-```
-
-**Output:**
-```text
+Output:
 H
 e
 l
 l
 o
-```
-
-**Explanation:**
+Explanation:
 - The loop accesses each character of the string.
-- `char` stores one character at a time.
-- `print(char)` displays each character separately.
+- char stores one character at a time.
+- print(char) displays each character separately.
+3. While Loop
+Definition: A while loop executes a block of code repeatedly as long as the given condition is True.
 
-## 3. While Loop
+Hinglish Meaning: While loop tab tak execute hota hai jab tak condition True hoti hai. Jaise hi condition False hoti hai, loop stop ho jata hai.
 
-**Definition:** A `while` loop executes a block of code repeatedly as long as the given condition is True.
-
-**Hinglish Meaning:** While loop tab tak execute hota hai jab tak condition True hoti hai. Jaise hi condition False hoti hai, loop stop ho jata hai.
-
-**Syntax:**
-```python
+Syntax:
 while condition:
     # code to execute
-```
-
-### Example 1: Using Counter
-
-```python
+Example 1: Using Counter
 counter = 0
 
 while (counter <= 5):
     print(counter)
     counter += 1
-```
-
-**Output:**
-```text
+Output:
 0
 1
 2
 3
 4
 5
-```
-
-**Explanation:**
-- Initially, `counter = 0`.
-- The loop checks whether `counter <= 5`.
+Explanation:
+- Initially, counter = 0.
+- The loop checks whether counter <= 5.
 - If True, it prints the counter.
-- `counter += 1` increases the value by 1.
+- counter += 1 increases the value by 1.
 - When the counter becomes 6, the condition becomes False and the loop stops.
-
-**Important:** Always update the variable inside a while loop when required. Otherwise, the loop may run indefinitely.
-
-### Example 2: while True
-
-`while True` creates an infinite loop because its condition is always True.
-
-```python
+Important: Always update the variable inside a while loop when required. Otherwise, the loop may run indefinitely.
+Example 2: while True
+while True creates an infinite loop because its condition is always True.
 while True:
     print("This will print indefinitely until the loop is broken")
     break
-```
+Explanation:
+- while True keeps the loop running.
+- break immediately terminates the loop.
+- In this example, the message prints only once because break executes immediately.
+4. Break Statement
+Definition: The break statement is used to terminate a loop immediately, even if the loop condition is still True.
 
-**Explanation:**
-- `while True` keeps the loop running.
-- `break` immediately terminates the loop.
-- In this example, the message prints only once because `break` executes immediately.
+Hinglish Meaning: Break ka use loop ko beech mein hi stop karne ke liye hota hai.
 
-## 4. Break Statement
-
-**Definition:** The `break` statement is used to terminate a loop immediately, even if the loop condition is still True.
-
-**Hinglish Meaning:** Break ka use loop ko beech mein hi stop karne ke liye hota hai.
-
-**Example:**
-```python
+Example:
 for i in range(10):
     if i == 5:
         break
     print(i)
-```
-
-**Output:**
-```text
+Output:
 0
 1
 2
 3
 4
-```
-
-**Explanation:**
+Explanation:
 - The loop starts from 0.
-- When `i` becomes 5, the condition `i == 5` becomes True.
-- `break` terminates the entire loop.
+- When i becomes 5, the condition i == 5 becomes True.
+- break terminates the entire loop.
 - Therefore, 5 and the remaining numbers are not printed.
+5. Continue Statement
+Definition: The continue statement skips the remaining code in the current iteration and moves to the next iteration of the loop.
 
-## 5. Continue Statement
+Hinglish Meaning: Continue ka use current iteration ko skip karne ke liye hota hai. Loop completely stop nahi hota, balki next iteration par chala jata hai.
 
-**Definition:** The `continue` statement skips the remaining code in the current iteration and moves to the next iteration of the loop.
-
-**Hinglish Meaning:** Continue ka use current iteration ko skip karne ke liye hota hai. Loop completely stop nahi hota, balki next iteration par chala jata hai.
-
-**Example:**
-```python
+Example:
 for i in range(10):
     if i == 5:
         continue
     print(i)
-```
-
-**Output:**
-```text
+Output:
 0
 1
 2
@@ -2932,219 +2029,457 @@ for i in range(10):
 7
 8
 9
-```
-
-**Explanation:**
+Explanation:
 - The loop starts from 0.
-- When `i` becomes 5, the `continue` statement executes.
-- It skips `print(i)` for that iteration.
+- When i becomes 5, the continue statement executes.
+- It skips print(i) for that iteration.
 - The loop continues with 6 and prints the remaining numbers.
-
-## 6. Difference Between for Loop and while Loop
-
-| For Loop | While Loop |
-|---|---|
-| Used to iterate over a sequence. | Used to repeat code while a condition is True. |
-| Commonly used when iterating over known sequences. | Useful when repetitions depend on a condition. |
-| Often uses `range()`. | Often uses a counter or condition. |
-
-## 7. Difference Between break and continue
-
-| Break | Continue |
-|---|---|
-| Terminates the entire loop. | Skips only the current iteration. |
-| No further iterations execute. | Next iteration starts. |
-| Completely stops the loop. | Keeps the loop running. |
-
-## 8. Quick Revision – Loops
-
-| Concept | Use |
-|---|---|
-| `for` | Iterates over a sequence. |
-| `while` | Repeats while a condition is True. |
-| `range()` | Generates a sequence of numbers. |
-| `break` | Terminates the loop. |
-| `continue` | Skips the current iteration. |
-| `while True` | Creates an infinite loop. |
-| `counter += 1` | Increases counter by 1. |
-
-## 9. Important Things to Remember
-
+6. Difference Between for Loop and while Loop
+For Loop	While Loop
+Used to iterate over a sequence.	Used to repeat code while a condition is True.
+Commonly used when iterating over known sequences.	Useful when repetitions depend on a condition.
+Often uses range().	Often uses a counter or condition.
+7. Difference Between break and continue
+Break	Continue
+Terminates the entire loop.	Skips only the current iteration.
+No further iterations execute.	Next iteration starts.
+Completely stops the loop.	Keeps the loop running.
+8. Quick Revision – Loops
+Concept	Use
+for	Iterates over a sequence.
+while	Repeats while a condition is True.
+range()	Generates a sequence of numbers.
+break	Terminates the loop.
+continue	Skips the current iteration.
+while True	Creates an infinite loop.
+counter += 1	Increases counter by 1.
+9. Important Things to Remember
 1. Loops help avoid writing repetitive code.
-2. Python has two main loops: `for` and `while`.
-3. `for` loops are commonly used with lists, strings and ranges.
-4. `range(5)` generates numbers from 0 to 4.
-5. `range(start, stop, step)` accepts three arguments.
-6. `while` loops execute as long as the condition is True.
-7. `break` stops the entire loop.
-8. `continue` skips only the current iteration.
+2. Python has two main loops: for and while.
+3. for loops are commonly used with lists, strings and ranges.
+4. range(5) generates numbers from 0 to 4.
+5. range(start, stop, step) accepts three arguments.
+6. while loops execute as long as the condition is True.
+7. break stops the entire loop.
+8. continue skips only the current iteration.
 9. Always be careful with infinite while loops.
-
----
-
-
-
-
-
-# ==========================================
-# PYTHON - FUNCTIONS NOTES
-# ==========================================
-
-# 1. WHAT ARE FUNCTIONS?
-# A function is a block of code designed to perform a specific task.
-# It can take inputs, process them, and return an output.
-# Functions help in organizing code, making it reusable, and improving readability.
-#
-# Simple Hindi Explanation:
-# Function code ka ek block hota hai jo kisi particular task ko perform karta hai.
-# Ek baar function bana kar usse baar-baar use kar sakte hain.
+ --------------------------------------------------------------------------FUNCTIONS NOTESs------------------------------------------------------------------
+Extra Points – More to Know
+- range(stop) starts at 0 and excludes the stop value.
+- A while loop needs a condition that can eventually become false, unless it is intentionally stopped with break.
+- break exits the nearest enclosing loop; continue skips the rest of the current iteration.
+- Be careful when changing a list while iterating over it; it can lead to unexpected results.
+<!-- ------------------------------------------------------------------------- END OF LOOPS & LOOP CONTROL STATEMENTS ------------------------------------------------------------------ -->
 
 
-# 2. DEFINING AND CALLING A FUNCTION
-# In Python, functions are defined using the 'def' keyword.
-#
-# Syntax:
-# def function_name():
-#     statements
 
 
-# 3. FUNCTION WITH PARAMETERS AND ARGUMENTS
-
-# Parameters are variables written inside the function definition.
-# Arguments are actual values passed when calling the function.
-
-# Example:
-
-# def greet(name, lname):
-#     print("Hello! Welcome to the world of Python functions.", name, lname)
-#     print("Functions are a great way to organize your code and make it reusable.")
-
-# greet("John", "Doe")  # Calling the function with arguments
-# greet("Alice", "Smith")
-
-# Output:
-# Hello! Welcome to the world of Python functions. John Doe
-# Functions are a great way to organize your code and make it reusable.
 
 
-# 4. RETURN STATEMENT
-# The return statement sends a result back from a function.
-# We can store the returned value in a variable and use it later.
-
-# Example:
-
-# def add_numbers(num1, num2):
-#     """This function takes two numbers as input and returns their sum."""
-#     return num1 + num2
-
-# c = add_numbers(5, 10)
-# print("The sum of the two numbers is:", c)
-
-# Output:
-# The sum of the two numbers is: 15
-
-# Difference between print() and return:
-# print() displays the output on the screen.
-# return sends the value back from the function.
 
 
-# 5. DEFAULT PARAMETERS
-# Default parameters are parameters that already have a predefined value.
-# If we do not pass an argument, the default value is automatically used.
-
-# Example:
-
-# def greet(name=""):
-#     print("Hello! Welcome to the world of Python functions.", name)
-
-# greet()         # Uses the default value of name
-# greet("John")   # Uses John instead of the default value
 
 
-# 6. MULTIPLE DEFAULT PARAMETERS
-# We can assign default values to multiple parameters in a function.
-
-# Example:
-
-# def greet(name="", city="delhi"):
-#     print("Hello! Welcome to the world of Python functions.", name, city)
-
-# greet()  # Uses both default values
-# greet("John")  # Name = John, City = Delhi
-# greet(city="New York", name="Alice")
-
-# Keyword Arguments:
-# We can pass values using parameter names.
-# This allows us to change the order of arguments while calling a function.
 
 
-# 7. LAMBDA FUNCTIONS
-# A lambda function is a small anonymous function.
-# It can take any number of arguments but contains only one expression.
-# It is defined using the 'lambda' keyword.
-# Lambda functions are useful for short and simple operations.
 
-# Syntax:
-# lambda arguments: expression
 
-# Example:
 
+
+
+
+<!-- ------------------------------------------------------------------------- FUNCTIONS IN PYTHON ------------------------------------------------------------------ -->Python – Functions Notes
+1. What Are Functions?
+A function is a block of code designed to perform a specific task. It can take inputs, process them, and return an output. Functions help organise code, make it reusable, and improve readability.
+
+Simple Hinglish Meaning: Function code ka ek block hota hai jo kisi particular task ko perform karta hai. Ek baar function bana kar usse baar-baar use kar sakte hain.
+2. Defining and Calling a Function
+In Python, functions are defined using the def keyword. A function runs when it is called.
+
+Syntax:
+def function_name():
+    statements
+
+function_name()
+Example:
+def greet():
+    print("Hello! Welcome to Python.")
+
+greet()
+Output:
+Hello! Welcome to Python.
+Explanation:
+- def is used to define a function.
+- greet is the function name.
+- The indented line is the function body.
+- greet() calls and executes the function.
+3. Parameters and Arguments
+Parameters are variables written inside the function definition. Arguments are the actual values passed when calling the function.
+
+Example:
+def greet(name, lname):
+    print("Hello! Welcome to the world of Python functions.", name, lname)
+    print("Functions are a great way to organize your code and make it reusable.")
+
+greet("John", "Doe")
+greet("Alice", "Smith")
+Output:
+Hello! Welcome to the world of Python functions. John Doe
+Functions are a great way to organize your code and make it reusable.
+Hello! Welcome to the world of Python functions. Alice Smith
+Functions are a great way to organize your code and make it reusable.
+Explanation:
+- name and lname are parameters.
+- "John" and "Doe" are arguments in the first function call.
+- "Alice" and "Smith" are arguments in the second function call.
+4. Return Statement
+The return statement sends a result back from a function. We can store the returned value in a variable and use it later.
+
+Example:
+def add_numbers(num1, num2):
+    """This function takes two numbers as input and returns their sum."""
+    return num1 + num2
+
+c = add_numbers(5, 10)
+print("The sum of the two numbers is:", c)
+Output:
+The sum of the two numbers is: 15
+Explanation:
+- num1 and num2 receive the values 5 and 10.
+- return num1 + num2 sends the sum back to the caller.
+- The returned value is stored in c.
+- print() displays the value of c.
+Difference Between print() and return
+print()	return
+Displays output on the screen.	Sends a value back from the function.
+Does not automatically make the displayed value available to the caller.	The returned value can be stored and used later.
+5. Default Parameters
+Default parameters are parameters that already have a predefined value. If we do not pass an argument, the default value is used.
+
+Example:
+def greet(name=""):
+    print("Hello! Welcome to the world of Python functions.", name)
+
+greet()
+greet("John")
+Explanation:
+- In greet(), no argument is passed, so the default empty string is used.
+- In greet("John"), the passed value replaces the default value.
+6. Multiple Default Parameters and Keyword Arguments
+We can assign default values to multiple parameters in a function.
+
+Example:
+def greet(name="", city="delhi"):
+    print("Hello! Welcome to the world of Python functions.", name, city)
+
+greet()
+greet("John")
+greet(city="New York", name="Alice")
+Explanation:
+- name has a default value of an empty string.
+- city has a default value of "delhi".
+- Keyword arguments pass values using parameter names.
+- Keyword arguments allow us to change the order of arguments when calling the function.
+7. Lambda Functions
+A lambda function is a small anonymous function. It can take any number of arguments but contains only one expression. It is defined using the lambda keyword and is useful for short operations.
+
+Syntax:
+lambda arguments: expression
+Example:
 add = lambda x, y: x + y
 result = add(5, 10)
 
 print(result)
-
-# Output:
-# 15
-
-# Explanation:
-# lambda = Creates a lambda function.
-# x, y = Arguments.
-# x + y = Expression.
-# add = Variable storing the lambda function.
-# add(5, 10) = Calls the function.
-# result = Stores the returned value.
-
-
-# 8. NORMAL FUNCTION VS LAMBDA FUNCTION
-#
-# Normal Function:
-# - Uses the def keyword.
-# - Can contain multiple statements.
-# - Useful for complex tasks.
-#
-# Lambda Function:
-# - Uses the lambda keyword.
-# - Contains only one expression.
-# - Useful for short operations.
-
-
-# ==========================================
-# QUICK REVISION
-# ==========================================
-
-# def       = Defines a function.
-# greet()   = Calls a function.
-# Parameters = Variables inside function definition.
-# Arguments  = Actual values passed during function call.
-# return     = Sends a value back from a function.
-# print()    = Displays output on the screen.
-# Default Parameters = Predefined parameter values.
-# Keyword Arguments  = Passes values using parameter names.
-# lambda    = Creates a small anonymous function.
-
-
-# ==========================================
-# IMPORTANT POINTS
-# ==========================================
-
-# 1. Functions are defined using the def keyword.
-# 2. A function executes when it is called.
-# 3. Parameters are written during function definition.
-# 4. Arguments are passed during function calling.
-# 5. Return sends a value back from the function.
-# 6. Default parameters have predefined values.
-# 7. Lambda functions contain only one expression.
-# 8. Functions make code reusable and organized.
+Output:
+15
+Explanation:
+- lambda creates a lambda function.
+- x and y are its arguments.
+- x + y is the expression.
+- add stores the lambda function.
+- add(5, 10) calls the function.
+- result stores the returned value.
+8. Normal Function vs Lambda Function
+Normal Function	Lambda Function
+Uses the def keyword.	Uses the lambda keyword.
+Can contain multiple statements.	Contains one expression.
+Useful for larger or more complex tasks.	Useful for short and simple operations.
+Usually has a function name.	Often used as a small anonymous function.
+9. Quick Revision
+Term	Meaning
+def	Defines a function.
+greet()	Calls a function.
+Parameter	Variable in the function definition.
+Argument	Actual value passed during a function call.
+return	Sends a value back from a function.
+print()	Displays output on the screen.
+Default parameter	Parameter with a predefined value.
+Keyword argument	Passes a value using the parameter name.
+lambda	Creates a small anonymous function.
+10. Important Points to Remember
+1. Functions are defined using the def keyword.
+2. A function executes when it is called.
+3. Parameters are written during function definition.
+4. Arguments are passed during function calling.
+5. return sends a value back from the function.
+6. print() displays a value but does not replace return.
+7. Default parameters have predefined values.
+8. Lambda functions contain only one expression.
+9. Functions make code reusable and organised.
+Extra Points – More to Know
+- If a function does not use an explicit return, Python returns None.
+- A function can have zero, one, or multiple parameters.
+- Function names should describe the task, for example calculate_total() or get_average().
+- Keep functions focused on one clear task whenever possible.
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ------------------------------------------------------------------------- END OF FUNCTIONS IN PYTHON ------------------------------------------------------------------ -->Final Learning Checklist
+- [ ] Day 1 – Python basics, pip, modules, OS, Pandas and NumPy
+- [ ] Day 2 – Importing modules, JSON and OS practical
+- [ ] Day 3 – Data types, comments, type conversion, input and operators
+- [ ] Day 5 – Lists
+- [ ] Day 6 – Tuples
+- [ ] Day 7 – Sets
+- [ ] Sets and dictionaries – methods and operations
+- [ ] Conditional statements
+- [ ] Loops and loop control statements
+- [ ] Functions
+- [ ] Local and global variables
+Git commit reminder: Use a short message describing the topic learned, for example: Learned Python functions, parameters, return, and lambda expressions.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ------------------------------------------------------------------------- LOCAL & GLOBAL VARIABLES ------------------------------------------------------------------ -->Python – Local and Global Variables
+1. Local Variable
+A local variable is a variable that is created inside a function and can only be accessed within that function.
+
+Simple Meaning (Hindi):
+Local variable woh variable hota hai jo kisi function ke andar banaya jata hai. Isko hum sirf usi function ke andar use kar sakte hain. Function ke bahar directly access nahi kar sakte.
+Example:
+def my_function_1():
+    local_variable_X = "I am a local variable"
+    print(local_variable_X)
+
+my_function_1()
+Output:
+I am a local variable
+Explanation:
+- my_function_1() is a function.
+- local_variable_X is created inside the function.
+- We can access this variable inside the function.
+- When we call the function, it prints the value.
+Same Variable Name Outside the Function:
+def my_function_1():
+    local_variable_X = "I am a local variable"
+    print(local_variable_X)
+
+my_function_1()
+
+local_variable_X = "I am not a local variable"
+
+my_function_1()
+Output:
+I am a local variable
+I am not a local variable
+I am a local variable
+Explanation:
+- First, the function prints its own local variable.
+- Then, we create another variable with the same name outside the function.
+- This outside variable does not change the local variable inside the function.
+- Both variables are separate and have their own values.
+Remember: Same variable name hone ka matlab ye nahi ki dono variables same hain. Dono ka scope alag ho sakta hai.
+2. Global Variable
+A global variable is a variable that is created outside all functions and can be accessed throughout the program.
+
+Simple Meaning (Hindi):
+Global variable woh variable hota hai jo function ke bahar create hota hai. Isko hum function ke andar aur bahar dono jagah access kar sakte hain.
+Example:
+global_variable_Y = 72
+
+def my_function():
+    print(global_variable_Y)
+
+my_function()
+print(global_variable_Y)
+Output:
+72
+72
+Explanation:
+- global_variable_Y = 72 is created outside the function.
+- We can access it inside the function.
+- We can also access it outside the function.
+- Both places can read the same global variable.
+3. Global Keyword
+The global keyword is used when we want to change the value of a global variable from inside a function.
+
+Simple Meaning (Hindi):
+Agar hume function ke andar se global variable ki original value change karni hai, toh hum global keyword ka use karte hain.
+Example:
+global_variable_Y = 72
+
+def my_function():
+    global global_variable_Y
+    global_variable_Y = 89
+    print(global_variable_Y)
+
+my_function()
+
+global_variable_Y = 84
+
+print(global_variable_Y)
+Output:
+89
+84
+Explanation Step by Step:
+1. global_variable_Y = 72 – Initially, the global variable has value 72.
+2. global global_variable_Y – Tells Python that we want to use the global variable, not create a local one.
+3. global_variable_Y = 89 – Changes the global variable's value to 89.
+4. print(global_variable_Y) – Prints 89.
+5. global_variable_Y = 84 – Outside the function, we change its value again to 84.
+6. print(global_variable_Y) – Prints the updated value 84.
+Important: A global variable's value can be changed both inside and outside a function.
+4. Difference Between Local and Global Variables
+Local Variable	Global Variable
+Created inside a function.	Created outside all functions.
+Accessible only inside its function.	Accessible throughout the program.
+Cannot be directly accessed outside its function.	Can be accessed inside and outside functions.
+Has local scope.	Has global scope.
+5. Important Points to Remember
+- Local Variable: Created inside a function.
+- Global Variable: Created outside a function.
+- global keyword: Used to modify a global variable inside a function.
+- A local variable and a global variable can have the same name but still be separate variables.
+- Without the global keyword, assigning a value to a variable inside a function normally creates a local variable.
+- Global variables can be read inside functions without using the global keyword. The keyword is needed when assigning to the global variable.
+6. Quick Revision
+Local Variable:
+def greet():
+    name = "Shriyanshi"
+    print(name)
+
+greet()
+Variable is accessible inside the function only.
+
+Global Variable:
+name = "Shriyanshi"
+
+def greet():
+    print(name)
+
+greet()
+Variable can be accessed inside and outside the function.
+
+Global Keyword:
+name = "Shriyanshi"
+
+def greet():
+    global name
+    name = "Python Learner"
+
+greet()
+print(name)
+Changes the original global variable.
+7. One-Line Concept to Remember
+- Local = Function ke andar.
+- Global = Function ke bahar.
+- global = Function ke andar se global variable ki value change karna.
+Git Commit Message
+Learned Python local and global variables, variable scope, and global keyword.
+Extra Points – More to Know
+- A function runs only when it is called.
+- print() displays a value; return sends a value back to the caller.
+- If a function has no explicit return, Python returns None.
+- Default parameters are used when the caller does not provide that argument.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ------------------------------------------------------------------------- END OF FUNCTIONS IN PYTHON ------------------------------------------------------------------ -->Extra Points – More to Know
+- A variable's scope determines where its name can be accessed.
+- A function can read a global variable without declaring it global; use global when assigning to the global name.
+- A local variable with the same name as a global variable is a separate name binding.
+- Avoid changing global variables unnecessarily. Passing values as arguments and returning results often makes functions easier to test.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ------------------------------------------------------------------------- END OF LOCAL & GLOBAL VARIABLES ------------------------------------------------------------------ -->Final Learning Checklist
+- [ ] Day 1 – Python basics, pip, modules, OS, Pandas and NumPy
+- [ ] Day 2 – Importing modules, JSON and OS practical
+- [ ] Day 3 – Data types, comments, type conversion, input and operators
+- [ ] Day 5 – Lists
+- [ ] Day 6 – Tuples
+- [ ] Day 7 – Sets
+- [ ] Sets and dictionaries – methods and operations
+- [ ] Conditional statements
+- [ ] Loops and loop control statements
+- [ ] Functions
+- [ ] Local and global variables
+Note: Day 4 was not included in the uploaded source, so no Day 4 lesson has been invented.
+
+Git commit reminder: Use a short message describing the topic learned, for example: Learned Python functions, parameters, return, and lambda expressions.
