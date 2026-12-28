@@ -1,6 +1,6 @@
 # Repository Instructions
 
-- After every user-facing code or file change, create a Git commit on the current branch.
+- After every user-facing code or file change, create a Git commit on the current branch and push the commit to the current branch's upstream.
 - Before committing, inspect `git status --short` and `git diff`.
 - Stage only the files relevant to the requested change; do not stage unrelated user changes.
 - Use a concise, descriptive commit message.
