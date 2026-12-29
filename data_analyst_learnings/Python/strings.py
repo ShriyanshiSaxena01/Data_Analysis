@@ -40,3 +40,6 @@ print(name.isnumeric())  # Check if all characters are digits
 print(name[0:5])  # Slicing from index 0 to 4
 print(name[2:5])  # Slicing from index 2 to 4
 print(name[2:-1])  # Slicing from index 1 to the second last character
+
+
+

@@ -2483,3 +2483,636 @@ Extra Points – More to Know
 Note: Day 4 was not included in the uploaded source, so no Day 4 lesson has been invented.
 
 Git commit reminder: Use a short message describing the topic learned, for example: Learned Python functions, parameters, return, and lambda expressions.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ----------------------------------------------------------------------------------FILE HANDLING
+---------------------------------------------------------------------------- -->
+
+
+
+# ============================================================
+# PYTHON – FILE HANDLING
+# ============================================================
+
+# File Handling in Python
+# File handling ka use files ko create, write, read aur update
+# karne ke liye hota hai. Isse hum data ko file mein
+# permanently store kar sakte hain aur baad mein read bhi kar sakte hain.
+
+
+# ------------------------------------------------------------
+# 1. PATH MODULE
+# ------------------------------------------------------------
+
+from pathlib import Path
+
+# Path class ka use file ka path locate karne ke liye hota hai.
+# __file__ current Python file ka path deta hai.
+# with_name() same folder mein file ka path create karta hai.
+
+file_path = Path(__file__).with_name("example.txt")
+
+
+# ------------------------------------------------------------
+# 2. write() METHOD
+# ------------------------------------------------------------
+
+# write() method ka use file mein text write karne ke liye hota hai.
+# "w" mode ka matlab Write Mode hai.
+# Agar file exist nahi karti, toh Python new file create karta hai.
+# Agar file already exist karti hai, toh purana content overwrite ho jata hai.
+
+a = "Hello, World!"
+
+file_path = Path(__file__).with_name("example.txt")
+
+with open(file_path, "w") as file:
+    file.write(a)
+
+print("Data successfully written to the file!")
+
+# Explanation:
+# open()       -> File ko open karta hai.
+# "w"          -> Write mode.
+# write()      -> File mein data write karta hai.
+# file         -> Opened file ka variable.
+
+
+# ------------------------------------------------------------
+# 3. read() METHOD
+# ------------------------------------------------------------
+
+# read() method ka use file ka complete content read karne ke liye hota hai.
+# "r" mode ka matlab Read Mode hai.
+
+file_path = Path(__file__).with_name("example.txt")
+
+with open(file_path, "r") as file:
+    content = file.read()
+
+print(content)
+
+# Explanation:
+# "r"          -> Read mode.
+# read()       -> Complete file content read karta hai.
+# content      -> Read kiya hua data store karta hai.
+# print()      -> Content display karta hai.
+
+# Output:
+# Hello, World!
+
+
+# ------------------------------------------------------------
+# 4. readlines() METHOD
+# ------------------------------------------------------------
+
+# readlines() method file ki saari lines ko read karke
+# ek list ke form mein return karta hai.
+
+file_path = Path(__file__).with_name("example.txt")
+
+with open(file_path, "r") as file:
+    content = file.readlines()
+
+print(content)
+
+# Explanation:
+# readlines()  -> File ki saari lines ko list mein return karta hai.
+# Har line list ka ek separate element hoti hai.
+# Lines ke end mein \n (newline character) ho sakta hai.
+
+# Example Output:
+# ['Hello, World!']
+
+
+# ------------------------------------------------------------
+# 5. append() METHOD
+# ------------------------------------------------------------
+
+# Append ka use existing file ke end mein new data add karne ke liye hota hai.
+# "a" mode ka matlab Append Mode hai.
+# Existing content delete nahi hota.
+
+a1 = "This is an appended line."
+
+file_path = Path(__file__).with_name("example.txt")
+
+with open(file_path, "a") as file:
+    file.write(a1 + "\n")
+
+# Explanation:
+# "a"          -> Append mode.
+# write()      -> New data file ke end mein add karta hai.
+# "\n"         -> New line create karta hai.
+# Agar file exist nahi karti, toh append mode new file create karta hai.
+
+
+# ------------------------------------------------------------
+# 6. with STATEMENT
+# ------------------------------------------------------------
+
+# with statement file handling ko easy aur safe banata hai.
+# Iska use karne se file automatically close ho jaati hai
+# jab code block complete ho jata hai.
+
+a2 = "This is another appended line88."
+
+with open(Path(__file__).with_name("example.txt"), "a") as f:
+    f.write(a2 + "\n")
+
+# Explanation:
+# with         -> File ko safely open karta hai.
+# as f         -> File ko f variable name deta hai.
+# f.write()    -> File mein data write karta hai.
+# Block finish hone par file automatically close ho jaati hai.
+
+# Important:
+# with statement use karne par manually close() call karne
+# ki zarurat nahi hoti.
+
+
+# ------------------------------------------------------------
+# 7. close() METHOD
+# ------------------------------------------------------------
+
+# close() method manually file close karne ke liye use hota hai.
+
+file = open("example.txt", "w")
+file.write("Hello Python")
+file.close()
+
+# Important:
+# with statement use karna better practice hai because
+# it automatically closes the file.
+
+
+# ------------------------------------------------------------
+# 8. FILE OPENING MODES
+# ------------------------------------------------------------
+
+# "r"  -> Read Mode
+#        File ka content read karne ke liye.
+
+# "w"  -> Write Mode
+#        File mein data write karne ke liye.
+#        Existing content overwrite ho jata hai.
+
+# "a"  -> Append Mode
+#        Existing file ke end mein data add karne ke liye.
+
+# "x"  -> Create Mode
+#        New file create karta hai.
+#        Agar file already exist karti hai toh error deta hai.
+
+# "r+" -> Read and Write Mode
+#        File ko read aur write dono kar sakte hain.
+
+# "w+" -> Write and Read Mode
+#        Read aur write dono kar sakte hain.
+#        Existing content overwrite ho jata hai.
+
+# "a+" -> Append and Read Mode
+#        File mein append aur read dono kar sakte hain.
+
+
+# ------------------------------------------------------------
+# 9. DIFFERENCE BETWEEN read() AND readlines()
+# ------------------------------------------------------------
+
+# read()
+# Complete file content ko ek string mein return karta hai.
+
+# readlines()
+# Complete file content ko lines ki list mein return karta hai.
+
+
+# ------------------------------------------------------------
+# 10. DIFFERENCE BETWEEN "w" AND "a"
+# ------------------------------------------------------------
+
+# "w" -> Purana content overwrite/replace karta hai.
+# "a" -> Purane content ko preserve karke new data add karta hai.
+
+
+# ------------------------------------------------------------
+# 11. EXTRA POINTS – MORE TO KNOW
+# ------------------------------------------------------------
+
+# 1. New Line Character (\n)
+# \n ka use next line mein text write karne ke liye hota hai.
+
+# Example:
+# file.write("Hello\n")
+# file.write("Welcome to Python")
+
+# 2. FileNotFoundError
+# Agar read mode mein file available nahi hai,
+# toh Python FileNotFoundError deta hai.
+
+# 3. write() Method
+# write() method string data ko file mein write karta hai.
+
+# 4. read() Method
+# read() method complete file content ko string mein return karta hai.
+
+# 5. readlines() Method
+# readlines() method file ki lines ko list mein return karta hai.
+
+# 6. with Statement
+# File operation complete hone ke baad file automatically close karta hai.
+
+# 7. Path()
+# File paths ko easily handle karne ke liye use hota hai.
+
+
+# ------------------------------------------------------------
+# 12. QUICK REVISION
+# ------------------------------------------------------------
+
+# open()       -> File open karna.
+# write()      -> File mein data write karna.
+# read()       -> Complete file read karna.
+# readlines()  -> File ki lines ko list mein read karna.
+# "r"          -> Read mode.
+# "w"          -> Write mode.
+# "a"          -> Append mode.
+# "x"          -> Create mode.
+# close()      -> File manually close karna.
+# with         -> File automatically close karna.
+# Path()       -> File path handle karna.
+# \n           -> New line character.
+
+
+# ------------------------------------------------------------
+# IMPORTANT POINTS TO REMEMBER
+# ------------------------------------------------------------
+
+# 1. File handling data ko permanently store karne ke liye use hota hai.
+# 2. open() function file open karta hai.
+# 3. "r" mode file read karne ke liye hota hai.
+# 4. "w" mode file write karne ke liye hota hai.
+# 5. "a" mode file ke end mein data add karta hai.
+# 6. write() string ko file mein write karta hai.
+# 7. read() complete content return karta hai.
+# 8. readlines() lines ko list mein return karta hai.
+# 9. with statement file automatically close karta hai.
+# 10. Path(__file__).with_name() same folder mein file locate karta hai.
+
+
+# ============================================================
+# END OF PYTHON – FILE HANDLING
+# ============================================================
+
+# Git Commit Message:
+# Add Python file handling notes and examples
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---------------------------------------------------------------------error handling----------------------------------------------------------------------------------------------------------
+
+
+
+# Python – Error Handling Notes
+
+## 1. What is Error Handling?
+
+**Error Handling** Python में एक ऐसा mechanism है जिसकी मदद से हम अपने program में आने वाली errors को safely handle कर सकते हैं।
+
+जब code में कोई error आती है, तो program अचानक बंद होने के बजाय उस error को handle कर सकता है और आगे execute हो सकता है।
+
+**Example:**
+
+अगर हम किसी number को 0 से divide करते हैं, तो Python `ZeroDivisionError` देता है।
+
+Error Handling की मदद से हम इस error को handle करके अपना custom message दिखा सकते हैं।
+
+---
+
+## 2. Keywords Used in Error Handling
+
+### 1. try
+
+- `try` Python का keyword है।
+- इसके अंदर हम वह code लिखते हैं जिसमें error आने की possibility होती है।
+- Python पहले try block के code को execute करने की कोशिश करता है।
+
+**Example:**
+
+```python
+try:
+    print(10 / 2)
+```
+
+### 2. except
+
+- `except` Python का keyword है।
+- इसका काम try block में आने वाली error को handle करना है।
+- अगर try block में error आती है, तो Python except block में चला जाता है।
+- अगर error नहीं आती, तो except block skip हो जाता है।
+
+### 3. as
+
+- `as` Python का keyword है।
+- इसका इस्तेमाल error की information को एक variable में store करने के लिए किया जाता है।
+
+**Example:**
+
+```python
+except Exception as e:
+    print(e)
+```
+
+यहाँ `e` एक variable है। इसमें error की information आती है।
+
+हम `e` की जगह कोई दूसरा नाम भी लिख सकते हैं, जैसे `error`, `x` या `msg`।
+
+### 4. finally
+
+- `finally` Python का keyword है।
+- इसके अंदर लिखा code normally हमेशा execute होता है, चाहे error आए या ना आए।
+- इसका इस्तेमाल ऐसे code के लिए किया जाता है जिसे दोनों situations में चलाना जरूरी हो।
+
+**Example:**
+
+```python
+try:
+    print(10 / 2)
+
+except Exception as e:
+    print(e)
+
+finally:
+    print("I will always run")
+```
+
+---
+
+## 3. Understanding Exception Syntax
+
+```python
+try:
+    # Risky code
+
+except Exception as e:
+    print("Some error occurred")
+    print(e)
+
+finally:
+    print("I will always run")
+```
+
+**Line-by-line explanation:**
+
+- `try` – Risky code को execute करने की कोशिश करता है।
+- `except` – Error आने पर उसे handle करता है।
+- `Exception` – Python की built-in class है, जो सामान्य exceptions को catch कर सकती है।
+- `as e` – Error की information को `e` variable में store करता है।
+- `print(e)` – Error का actual message दिखाता है।
+- `finally` – अपना code execute करता है, चाहे error आए या ना आए।
+
+---
+
+## 4. Classes Used in Error Handling
+
+### 1. Exception
+
+- `Exception` Python की built-in class है।
+- यह कई सामान्य error types की base class है।
+- इसका इस्तेमाल different types की errors को handle करने के लिए किया जा सकता है।
+
+### 2. ValueError
+
+- जब सही type की जगह गलत value दी जाती है, तब यह error आती है।
+
+**Example:**
+
+```python
+x = int("hello")
+```
+
+यहाँ `int()` को number चाहिए, लेकिन हमने text दिया है।
+
+इसलिए `ValueError` आएगी।
+
+### 3. ZeroDivisionError
+
+- जब किसी number को zero से divide करने की कोशिश करते हैं, तब यह error आती है।
+
+**Example:**
+
+```python
+print(10 / 0)
+```
+
+Output: `ZeroDivisionError: division by zero`
+
+---
+
+## 5. Handling Multiple Errors
+
+हम अलग-अलग errors के लिए multiple except blocks लिख सकते हैं।
+
+**Example:**
+
+```python
+try:
+    x = int(input("Enter a number: "))
+    y = 10 / x
+
+except ValueError:
+    print("Please enter a valid number")
+
+except ZeroDivisionError:
+    print("Division by zero is not allowed")
+```
+
+**Explanation:**
+
+1. सबसे पहले try block execute होगा।
+2. User से एक number input लिया जाएगा।
+3. Python 10 को उस number से divide करेगा।
+4. अगर user text डालता है, तो `ValueError` आएगी।
+5. अगर user 0 डालता है, तो `ZeroDivisionError` आएगी।
+6. Python उसी error के matching except block को execute करेगा।
+
+**Remember:** Multiple except blocks अलग-अलग errors के लिए अलग messages दिखाने में मदद करते हैं।
+
+---
+
+## 6. Complete Error Handling Example
+
+```python
+print("Initializing...")
+
+a = int(input("Enter a: "))
+b = int(input("Enter b: "))
+
+try:
+    print("The value of a/b is:", a / b)
+
+except Exception as e:
+    print("Some error occurred! - ", e)
+
+finally:
+    print("Thank you...")
+```
+
+### Output – When No Error Occurs
+
+```text
+Initializing...
+Enter a: 10
+Enter b: 2
+The value of a/b is: 5.0
+Thank you...
+```
+
+### Output – When Error Occurs
+
+```text
+Initializing...
+Enter a: 5
+Enter b: 0
+Some error occurred! - division by zero
+Thank you...
+```
+
+**Why does this happen?**
+
+- `Initializing...` सबसे पहले print होता है।
+- फिर user से दो inputs लिए जाते हैं।
+- अगर division successfully होता है, तो try block execute होता है।
+- अगर error आती है, तो except block execute होता है।
+- `e` के अंदर Python का actual error message आता है।
+- आखिर में finally block execute होता है।
+
+**Important:** `print(e)` लिखने पर error का actual message दिखाई देता है। यह message Python खुद provide करता है।
+
+---
+
+## 7. Additional Important Python Error Classes
+
+ये कुछ और important built-in exception classes हैं जिन्हें आगे सीखना चाहिए।
+
+### 1. TypeError
+जब किसी operation में गलत data types इस्तेमाल किए जाते हैं।
+
+```python
+print("Hello" + 10)
+```
+
+### 2. NameError
+जब किसी ऐसे variable का इस्तेमाल करते हैं जो define नहीं किया गया है।
+
+```python
+print(username)
+```
+
+### 3. IndexError
+जब list में मौजूद नहीं होने वाले index को access करते हैं।
+
+```python
+numbers = [10, 20, 30]
+print(numbers[5])
+```
+
+### 4. KeyError
+जब dictionary में मौजूद नहीं होने वाली key को access करते हैं।
+
+```python
+student = {"name": "Rahul"}
+print(student["age"])
+```
+
+### 5. FileNotFoundError
+जब ऐसी file open करने की कोशिश करते हैं जो specified location पर मौजूद नहीं है।
+
+```python
+file = open("data.txt", "r")
+```
+
+### 6. ModuleNotFoundError
+जब ऐसा Python module import करते हैं जो available या installed नहीं है।
+
+```python
+import unknownmodule
+```
+
+### 7. AttributeError
+जब किसी object में मौजूद नहीं होने वाले attribute या method को access करते हैं।
+
+```python
+number = 10
+number.append(20)
+```
+
+---
+
+## 8. Quick Revision
+
+| Keyword / Class | Meaning |
+|---|---|
+| try | Risky code चलाने की कोशिश |
+| except | Error को handle करना |
+| as | Error को variable में store करना |
+| finally | Normally हर situation में execute होना |
+| Exception | General exception की base class |
+| ValueError | गलत value |
+| ZeroDivisionError | Zero से division |
+| TypeError | गलत data type का operation |
+| NameError | Undefined variable |
+| IndexError | Invalid list index |
+| KeyError | Missing dictionary key |
+| FileNotFoundError | File नहीं मिली |
+| ModuleNotFoundError | Module नहीं मिला |
+| AttributeError | Invalid attribute या method |
+
+### Important Points to Remember
+
+1. `try`, `except`, `as` और `finally` Python keywords हैं।
+2. `Exception`, `ValueError` और `ZeroDivisionError` classes हैं।
+3. `e` कोई keyword या class नहीं है। यह एक variable है।
+4. Multiple except blocks अलग-अलग errors को handle कर सकते हैं।
+5. अगर try में error नहीं आती, तो except skip होता है।
+6. अगर try में error आती है, तो matching except block execute होता है।
+7. Finally block normally दोनों situations में execute होता है।
+8. Python खुद error का actual message provide करता है।
+
+**End of Python Error Handling Notes**

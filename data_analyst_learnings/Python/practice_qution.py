@@ -112,27 +112,49 @@
 # sum = num1+num2
 # print("The sum of", num1, "and", num2, "is:", sum)
 
+# ------------------------------------------------------------------------------------------------------------
+
 
 
 # 2. Take one number as input from the user and check whether it is even or odd.
 
 
-num1 = int(input("Enter a number: "))
+# num1 = int(input("Enter a number: "))
 
-if num1%2==0:
-    print(num1, "is an even number.")
-else:
-    print(num1, "is an odd number.")
+# if num1%2==0:
+#     print(num1, "is an even number.")
+# else:
+#     print(num1, "is an odd number.")
 
 
-
+# ------------------------------------------------------------------------------------------------------------
 
 
 
 # Medium
 # 3. Take marks for three subjects as input from the user and calculate the total marks and percentage.
 
+
+
+# num1 = float(input("Enter marks for subject 1: "))
+# num2 = float(input("Enter marks for subject 2: "))  
+# num3 = float(input("Enter marks for subject 3: "))
+
+# total_marks = num1 + num2 + num3
+# percentage = (total_marks / 300) * 100
+
+# print(f"Total Marks: {total_marks}")
+# print(f"Percentage: {percentage:.2f}%")
+
+
+
+
 # 4. Take seconds as input from the user and convert them into minutes and remaining seconds.
+
+
+
+
+
 # Hard
 # 5. Create a Shopping Bill Calculator that asks the user to enter the product price, quantity, and discount percentage.
 # - Calculate the total price before discount.
